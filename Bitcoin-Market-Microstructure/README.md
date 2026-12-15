@@ -6,7 +6,7 @@ If one quote feed is 250 milliseconds behind, which feed would you refresh first
 
 In this sample, **refreshing spot quotes gave the larger improvement**. Spot quotes also updated more often. Giving equal weight to spot-only and perpetual-only updates reduced the estimated advantage by 43%. When both feeds updated, the confidence interval included zero. The evidence leaves open which market leads price discovery.
 
-[Quote refresh study](research/quote_refresh.ipynb) · [Holdout evaluation](research/holdout.ipynb) · [Live collector](collector/) · [All six figures](figures/)
+[Quote refresh study](research/quote_refresh.ipynb) · [Holdout evaluation](research/holdout.ipynb) · [Execution and adverse selection](execution_research/) · [Research report (PDF)](execution_research/BTC_Execution_Research.pdf) · [Live collector](collector/) · [Forecast figures](figures/)
 
 ![Forecast accuracy as the simulated delay increases for each feed at five and thirty seconds](figures/delay_curves.png)
 
@@ -14,7 +14,7 @@ In this sample, **refreshing spot quotes gave the larger improvement**. Spot quo
 
 ## Data collection and feature extraction
 
-I collected 14,295,999 messages from four Kraken WebSocket streams in December 2026. Separate connections recorded best quotes and individual trades for spot and perpetual markets. The [collector](collector/) saved timestamped messages in partitioned Parquet files.
+I collected 14,955,662 messages from four Kraken WebSocket streams over 74 hours in December 2026. The original forecasting study used the first 14,295,999 messages. The execution study also covers the remaining 659,663 messages. Separate connections recorded best quotes and individual trades for spot and perpetual markets. The [collector](collector/) saved timestamped messages in partitioned Parquet files.
 
 At each one-second decision time, I used the latest eligible quotes and the previous five seconds of trades. [features.py](features.py) shows how I built the six inputs, resolved simultaneous updates and excluded labels that crossed connection gaps. The target was the forward spot midpoint log return in basis points, `10,000 × log(mid[t+h] / mid[t])`.
 
@@ -51,6 +51,22 @@ The model ranking changed with the horizon. Paired 15-minute block bootstrap int
 
 See [performance by two-hour segment](figures/holdout_stability.png) and [hourly message rates](figures/feed_quality.png) for variation within the recording.
 
+## Execution timing and adverse selection
+
+When the aggressive trader followed the five-second forecast, the passive counterparty fared worse relative to the subsequent midpoint. At a simulated 100 ms delay, that gap averaged **1.07 bp** in the original evaluation and **1.43 bp** in the later window. It persisted when I compared buys and sells within the same forecast second. Public trades cannot establish which orders a particular market maker would have filled.
+
+| Part of the same recording | Hours | Use |
+| --- | ---: | --- |
+| Development | 57.60 | Fit and validate the forecasting model |
+| Original evaluation | 11.63 | Score the frozen model using the first holdout export |
+| Later window | 4.77 | Apply the same model to the rest of the completed recording |
+
+The original export ended at 07:25 UTC on December 7. I kept that cutoff so the original results remain comparable. The final recording continued until 12:11 UTC. The full connection log revealed five returns that crossed reconnects. The execution study reproduced all 41,845 original five-second forecasts and excluded those five returns from its revised scoring.
+
+For orders that had to finish within five seconds, five equal slices cost slightly less on average than timing the order with the forecast. A separate simulation that crossed the spread to trade every eligible signal lost money in both periods before fees.
+
+[Read the research note](execution_research/BTC_Execution_Research.pdf) · [Execution notebook](execution_research/execution_optimization.ipynb) · [Adverse selection notebook](execution_research/adverse_selection.ipynb) · [Replay methods](execution_research/METHODS.md)
+
 ## Conclusions
 
 **Model choice depends on the forecast horizon.** Boosted trees reduced five-second RMSE from 3.5738 to 3.5641 bp. At 30 seconds, ridge had the smaller error, though its advantage over predicting zero remained uncertain.
@@ -59,7 +75,7 @@ See [performance by two-hour segment](figures/holdout_stability.png) and [hourly
 
 ## Reproduce the research figures
 
-Both notebooks include saved outputs for viewing on GitHub. To regenerate them locally, use Python 3.12 in a virtual environment and run these commands from the repository root.
+The two forecasting notebooks include saved outputs for viewing on GitHub. To regenerate their figures, use Python 3.12 in a virtual environment and run these commands from the Bitcoin-Market-Microstructure folder. The [execution study](execution_research/#reproduce) includes separate instructions for its notebooks and replay.
 
 ```bash
 python -m pip install -r research/requirements.txt
