@@ -1,0 +1,17 @@
+venue,symbol,channel,rows
+recorder,,system,10541
+kraken_spot,,system,430
+kraken_perp,,system,408
+kraken_perp_legacy,,system,2
+coinbase_spot,,system,14
+kraken_perp,PF_XBTUSD,ticker,35020
+kraken_spot,BTC/USD,ticker,280148
+kraken_spot,BTC/USD,book,2814217
+kraken_perp_legacy,PF_XBTUSD,book,20481810
+kraken_perp_legacy,PF_XBTUSD,ticker,57874
+coinbase_spot,BTC-USD,book,614653
+kraken_perp,PF_XBTUSD,book,12256688
+coinbase_spot,BTC-USD,trade,302322
+kraken_perp_legacy,PF_XBTUSD,trade,54384
+kraken_perp,PF_XBTUSD,trade,54384
+kraken_spot,BTC/USD,trade,40309

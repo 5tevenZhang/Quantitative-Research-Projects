@@ -1,0 +1,2 @@
+monotonic_s,wall_s,relative_drift_ms,ppm,max_abs_sample_change_ms,stalls,p50_ms,max_ms
+36003.0388101,36003.787234,748.423900001,20.7877980508,0.313699997962,57,125,265

@@ -1,0 +1,189 @@
+experiment,step,before,removed,remaining
+K5000,eligible grid,36000,0,36000
+K5000,history 11 seconds and data end,36000,16,35984
+K5000,clock and scheduler mask,35984,924,35060
+K5000,K session and snapshot,35060,2,35058
+K5000,K current live state,35058,20,35038
+K5000,K source last 1.5s continuously fresh,35038,1966,33072
+K5000,K features over 10s within 5s freshness,33072,0,33072
+K5000,P session and snapshot,33072,0,33072
+K5000,P current live state,33072,0,33072
+K5000,P source last 1.5s continuously fresh,33072,39,33033
+K5000,P features over 10s within 5s freshness,33033,0,33033
+K5000,C session and snapshot,33033,45,32988
+K5000,C current live state,32988,0,32988
+K5000,C source last 1.5s continuously fresh,32988,64,32924
+K5000,C features over 10s within 5s freshness,32924,0,32924
+K5000,target continuous session,32924,0,32924
+K5000,target endpoints,32924,289,32635
+K5000-decision,eligible grid,36000,0,36000
+K5000-decision,history 11 seconds and data end,36000,11,35989
+K5000-decision,clock and scheduler mask,35989,0,35989
+K5000-decision,K session and snapshot,35989,2,35987
+K5000-decision,K current live state,35987,20,35967
+K5000-decision,K source last 1.5s continuously fresh,35967,2008,33959
+K5000-decision,K features over 10s within 5s freshness,33959,0,33959
+K5000-decision,P session and snapshot,33959,0,33959
+K5000-decision,P current live state,33959,0,33959
+K5000-decision,P source last 1.5s continuously fresh,33959,39,33920
+K5000-decision,P features over 10s within 5s freshness,33920,0,33920
+K5000-decision,C session and snapshot,33920,60,33860
+K5000-decision,C current live state,33860,0,33860
+K5000-decision,C source last 1.5s continuously fresh,33860,64,33796
+K5000-decision,C features over 10s within 5s freshness,33796,0,33796
+K5000-decision,target continuous session,33796,0,33796
+K5000-decision,target endpoints,33796,0,33796
+K5000-available,eligible grid,33796,0,33796
+K5000-available,only lag warnings known by decision,33796,593,33203
+K5000-available,label exists in segment,33203,5,33198
+K5000-bridge,eligible grid,32635,0,32635
+K5000-bridge,frozen ready,32635,335,32300
+K5000-bridge,historical book path,32300,0,32300
+K30000,eligible grid,36000,0,36000
+K30000,history 11 seconds and data end,36000,41,35959
+K30000,clock and scheduler mask,35959,2248,33711
+K30000,K session and snapshot,33711,2,33709
+K30000,K current live state,33709,20,33689
+K30000,K source last 1.5s continuously fresh,33689,1902,31787
+K30000,K features over 10s within 5s freshness,31787,0,31787
+K30000,P session and snapshot,31787,0,31787
+K30000,P current live state,31787,0,31787
+K30000,P source last 1.5s continuously fresh,31787,39,31748
+K30000,P features over 10s within 5s freshness,31748,0,31748
+K30000,C session and snapshot,31748,45,31703
+K30000,C current live state,31703,0,31703
+K30000,C source last 1.5s continuously fresh,31703,61,31642
+K30000,C features over 10s within 5s freshness,31642,0,31642
+K30000,target continuous session,31642,0,31642
+K30000,target endpoints,31642,309,31333
+K30000-decision,eligible grid,36000,0,36000
+K30000-decision,history 11 seconds and data end,36000,11,35989
+K30000-decision,clock and scheduler mask,35989,0,35989
+K30000-decision,K session and snapshot,35989,2,35987
+K30000-decision,K current live state,35987,20,35967
+K30000-decision,K source last 1.5s continuously fresh,35967,2008,33959
+K30000-decision,K features over 10s within 5s freshness,33959,0,33959
+K30000-decision,P session and snapshot,33959,0,33959
+K30000-decision,P current live state,33959,0,33959
+K30000-decision,P source last 1.5s continuously fresh,33959,39,33920
+K30000-decision,P features over 10s within 5s freshness,33920,0,33920
+K30000-decision,C session and snapshot,33920,60,33860
+K30000-decision,C current live state,33860,0,33860
+K30000-decision,C source last 1.5s continuously fresh,33860,64,33796
+K30000-decision,C features over 10s within 5s freshness,33796,0,33796
+K30000-decision,target continuous session,33796,0,33796
+K30000-decision,target endpoints,33796,0,33796
+K30000-available,eligible grid,33796,0,33796
+K30000-available,only lag warnings known by decision,33796,593,33203
+K30000-available,label exists in segment,33203,28,33175
+K30000-bridge,eligible grid,31333,0,31333
+K30000-bridge,frozen ready,31333,335,30998
+K30000-bridge,historical book path,30998,0,30998
+P5000,eligible grid,36000,0,36000
+P5000,history 11 seconds and data end,36000,16,35984
+P5000,clock and scheduler mask,35984,924,35060
+P5000,K session and snapshot,35060,2,35058
+P5000,K current live state,35058,20,35038
+P5000,K source last 1.5s continuously fresh,35038,1966,33072
+P5000,K features over 10s within 5s freshness,33072,0,33072
+P5000,P session and snapshot,33072,0,33072
+P5000,P current live state,33072,0,33072
+P5000,P source last 1.5s continuously fresh,33072,39,33033
+P5000,P features over 10s within 5s freshness,33033,0,33033
+P5000,C session and snapshot,33033,45,32988
+P5000,C current live state,32988,0,32988
+P5000,C source last 1.5s continuously fresh,32988,64,32924
+P5000,C features over 10s within 5s freshness,32924,0,32924
+P5000,target continuous session,32924,0,32924
+P5000,target endpoints,32924,9,32915
+P5000-decision,eligible grid,36000,0,36000
+P5000-decision,history 11 seconds and data end,36000,11,35989
+P5000-decision,clock and scheduler mask,35989,0,35989
+P5000-decision,K session and snapshot,35989,2,35987
+P5000-decision,K current live state,35987,20,35967
+P5000-decision,K source last 1.5s continuously fresh,35967,2008,33959
+P5000-decision,K features over 10s within 5s freshness,33959,0,33959
+P5000-decision,P session and snapshot,33959,0,33959
+P5000-decision,P current live state,33959,0,33959
+P5000-decision,P source last 1.5s continuously fresh,33959,39,33920
+P5000-decision,P features over 10s within 5s freshness,33920,0,33920
+P5000-decision,C session and snapshot,33920,60,33860
+P5000-decision,C current live state,33860,0,33860
+P5000-decision,C source last 1.5s continuously fresh,33860,64,33796
+P5000-decision,C features over 10s within 5s freshness,33796,0,33796
+P5000-decision,target continuous session,33796,0,33796
+P5000-decision,target endpoints,33796,0,33796
+P5000-available,eligible grid,33796,0,33796
+P5000-available,only lag warnings known by decision,33796,593,33203
+P5000-available,label exists in segment,33203,5,33198
+P30000,eligible grid,36000,0,36000
+P30000,history 11 seconds and data end,36000,41,35959
+P30000,clock and scheduler mask,35959,2248,33711
+P30000,K session and snapshot,33711,2,33709
+P30000,K current live state,33709,20,33689
+P30000,K source last 1.5s continuously fresh,33689,1902,31787
+P30000,K features over 10s within 5s freshness,31787,0,31787
+P30000,P session and snapshot,31787,0,31787
+P30000,P current live state,31787,0,31787
+P30000,P source last 1.5s continuously fresh,31787,39,31748
+P30000,P features over 10s within 5s freshness,31748,0,31748
+P30000,C session and snapshot,31748,45,31703
+P30000,C current live state,31703,0,31703
+P30000,C source last 1.5s continuously fresh,31703,61,31642
+P30000,C features over 10s within 5s freshness,31642,0,31642
+P30000,target continuous session,31642,0,31642
+P30000,target endpoints,31642,22,31620
+P30000-decision,eligible grid,36000,0,36000
+P30000-decision,history 11 seconds and data end,36000,11,35989
+P30000-decision,clock and scheduler mask,35989,0,35989
+P30000-decision,K session and snapshot,35989,2,35987
+P30000-decision,K current live state,35987,20,35967
+P30000-decision,K source last 1.5s continuously fresh,35967,2008,33959
+P30000-decision,K features over 10s within 5s freshness,33959,0,33959
+P30000-decision,P session and snapshot,33959,0,33959
+P30000-decision,P current live state,33959,0,33959
+P30000-decision,P source last 1.5s continuously fresh,33959,39,33920
+P30000-decision,P features over 10s within 5s freshness,33920,0,33920
+P30000-decision,C session and snapshot,33920,60,33860
+P30000-decision,C current live state,33860,0,33860
+P30000-decision,C source last 1.5s continuously fresh,33860,64,33796
+P30000-decision,C features over 10s within 5s freshness,33796,0,33796
+P30000-decision,target continuous session,33796,0,33796
+P30000-decision,target endpoints,33796,0,33796
+P30000-available,eligible grid,33796,0,33796
+P30000-available,only lag warnings known by decision,33796,593,33203
+P30000-available,label exists in segment,33203,28,33175
+C5000,eligible grid,36000,0,36000
+C5000,history 11 seconds and data end,36000,16,35984
+C5000,clock and scheduler mask,35984,924,35060
+C5000,K session and snapshot,35060,2,35058
+C5000,K current live state,35058,20,35038
+C5000,K source last 1.5s continuously fresh,35038,1966,33072
+C5000,K features over 10s within 5s freshness,33072,0,33072
+C5000,P session and snapshot,33072,0,33072
+C5000,P current live state,33072,0,33072
+C5000,P source last 1.5s continuously fresh,33072,39,33033
+C5000,P features over 10s within 5s freshness,33033,0,33033
+C5000,C session and snapshot,33033,45,32988
+C5000,C current live state,32988,0,32988
+C5000,C source last 1.5s continuously fresh,32988,64,32924
+C5000,C features over 10s within 5s freshness,32924,0,32924
+C5000,target continuous session,32924,11,32913
+C5000,target endpoints,32913,13,32900
+C30000,eligible grid,36000,0,36000
+C30000,history 11 seconds and data end,36000,41,35959
+C30000,clock and scheduler mask,35959,2248,33711
+C30000,K session and snapshot,33711,2,33709
+C30000,K current live state,33709,20,33689
+C30000,K source last 1.5s continuously fresh,33689,1902,31787
+C30000,K features over 10s within 5s freshness,31787,0,31787
+C30000,P session and snapshot,31787,0,31787
+C30000,P current live state,31787,0,31787
+C30000,P source last 1.5s continuously fresh,31787,39,31748
+C30000,P features over 10s within 5s freshness,31748,0,31748
+C30000,C session and snapshot,31748,45,31703
+C30000,C current live state,31703,0,31703
+C30000,C source last 1.5s continuously fresh,31703,61,31642
+C30000,C features over 10s within 5s freshness,31642,0,31642
+C30000,target continuous session,31642,81,31561
+C30000,target endpoints,31561,25,31536

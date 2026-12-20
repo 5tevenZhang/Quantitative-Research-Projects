@@ -1,0 +1,5 @@
+previous_s,reset_s,UTC,between_s,event,detected_s,error,snap_to_live_ms,lag_overlap,grid_gap,affected_5s,affected_30s
+8434.0502735,8439.0581683,2026-12-20 00:39:12.848619,5.0078948,reseed,,,708.6817,False,5,21,46
+27345.8451338,27353.3740368,2026-12-20 05:54:27.557677,7.528903,reconnect,27347.7324758,ConnectionClosedError: no close frame received or sent,124.6521,False,8,24,49
+27968.7719469,27977.9946319,2026-12-20 06:04:52.191134,9.222685,reconnect,27968.9014431,ConnectionClosedError: no close frame received or sent,147.2918,False,9,25,50
+29406.0640715,29410.0886266,2026-12-20 06:28:44.315089,4.0245551,reconnect,29406.50678,ConnectionClosedError: no close frame received or sent,197.3695,True,4,20,45

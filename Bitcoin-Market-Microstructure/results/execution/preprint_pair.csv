@@ -1,0 +1,2 @@
+h,n,blocks,positive_blocks,delta_mse,delta_mse_lo,delta_mse_hi,gain_pct,gain_pct_lo,gain_pct_hi,delta_r2,delta_r2_lo,delta_r2_hi,p_sign
+5,5696,8,6,0.0606062294809,-0.0152834427769,0.14175276005,2.61352847339,-0.822476474645,8.34412577041,0.0199868512526,-0.00611165071712,0.0575737683979,0.2265625

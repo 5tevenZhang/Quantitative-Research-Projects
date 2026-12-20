@@ -1,0 +1,69 @@
+experiment,step,before,removed,remaining
+unified,eligible grid,36000,0,36000
+unified,five second uninterrupted history,36000,5,35995
+unified,past scheduler and clock,35995,322,35673
+unified,K session,35673,2,35671
+unified,K eligible quote,35671,20,35651
+unified,K live trade window,35651,18,35633
+unified,P session,35633,0,35633
+unified,P eligible quote,35633,0,35633
+unified,P live trade window,35633,358,35275
+unified5,eligible grid,35275,0,35275
+unified5,target ends within sample,35275,3,35272
+unified5,target book path,35272,5,35267
+unified5,target scheduler,35267,275,34992
+unified30,eligible grid,35275,0,35275
+unified30,target ends within sample,35275,28,35247
+unified30,target book path,35247,20,35227
+unified30,target scheduler,35227,1613,33614
+legacy,eligible grid,36000,0,36000
+legacy,five second uninterrupted history,36000,5,35995
+legacy,past scheduler and clock,35995,322,35673
+legacy,K session,35673,2,35671
+legacy,K eligible quote,35671,20,35651
+legacy,K live trade window,35651,18,35633
+legacy,L session,35633,0,35633
+legacy,L eligible quote,35633,1,35632
+legacy,L live trade window,35632,367,35265
+legacy5,eligible grid,35265,0,35265
+legacy5,target ends within sample,35265,3,35262
+legacy5,target book path,35262,5,35257
+legacy5,target scheduler,35257,274,34983
+legacy30,eligible grid,35265,0,35265
+legacy30,target ends within sample,35265,28,35237
+legacy30,target book path,35237,20,35217
+legacy30,target scheduler,35217,1612,33605
+tickers,eligible grid,36000,0,36000
+tickers,five second uninterrupted history,36000,5,35995
+tickers,past scheduler and clock,35995,322,35673
+tickers,Kt session,35673,2,35671
+tickers,Kt eligible quote,35671,283,35388
+tickers,Kt live trade window,35388,17,35371
+tickers,Pt session,35371,0,35371
+tickers,Pt eligible quote,35371,1,35370
+tickers,Pt live trade window,35370,355,35015
+tickers5,eligible grid,35015,0,35015
+tickers5,target ends within sample,35015,3,35012
+tickers5,target book path,35012,5,35007
+tickers5,target scheduler,35007,274,34733
+tickers30,eligible grid,35015,0,35015
+tickers30,target ends within sample,35015,28,34987
+tickers30,target book path,34987,20,34967
+tickers30,target scheduler,34967,1608,33359
+legacy_tickers,eligible grid,36000,0,36000
+legacy_tickers,five second uninterrupted history,36000,5,35995
+legacy_tickers,past scheduler and clock,35995,322,35673
+legacy_tickers,Kt session,35673,2,35671
+legacy_tickers,Kt eligible quote,35671,283,35388
+legacy_tickers,Kt live trade window,35388,17,35371
+legacy_tickers,Lt session,35371,0,35371
+legacy_tickers,Lt eligible quote,35371,5,35366
+legacy_tickers,Lt live trade window,35366,364,35002
+legacy_tickers5,eligible grid,35002,0,35002
+legacy_tickers5,target ends within sample,35002,3,34999
+legacy_tickers5,target book path,34999,5,34994
+legacy_tickers5,target scheduler,34994,270,34724
+legacy_tickers30,eligible grid,35002,0,35002
+legacy_tickers30,target ends within sample,35002,28,34974
+legacy_tickers30,target book path,34974,20,34954
+legacy_tickers30,target scheduler,34954,1603,33351

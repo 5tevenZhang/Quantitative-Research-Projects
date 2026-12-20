@@ -1,0 +1,778 @@
+experiment,step,before,removed,remaining,target
+100,eligible grid,36000,0,36000,K
+100,history 11 seconds and data end,36000,11,35989,K
+100,clock and scheduler mask,35989,657,35332,K
+100,K session and snapshot,35332,2,35330,K
+100,K current live state,35330,20,35310,K
+100,K source last 1.5s continuously fresh,35310,1981,33329,K
+100,K features over 10s within 5s freshness,33329,0,33329,K
+100,P session and snapshot,33329,0,33329,K
+100,P current live state,33329,0,33329,K
+100,P source last 1.5s continuously fresh,33329,39,33290,K
+100,P features over 10s within 5s freshness,33290,0,33290,K
+100,C session and snapshot,33290,48,33242,K
+100,C current live state,33242,0,33242,K
+100,C source last 1.5s continuously fresh,33242,64,33178,K
+100,C features over 10s within 5s freshness,33178,0,33178,K
+100,target continuous session,33178,0,33178,K
+100,target endpoints,33178,88,33090,K
+250,eligible grid,36000,0,36000,K
+250,history 11 seconds and data end,36000,11,35989,K
+250,clock and scheduler mask,35989,664,35325,K
+250,K session and snapshot,35325,2,35323,K
+250,K current live state,35323,20,35303,K
+250,K source last 1.5s continuously fresh,35303,1981,33322,K
+250,K features over 10s within 5s freshness,33322,0,33322,K
+250,P session and snapshot,33322,0,33322,K
+250,P current live state,33322,0,33322,K
+250,P source last 1.5s continuously fresh,33322,39,33283,K
+250,P features over 10s within 5s freshness,33283,0,33283,K
+250,C session and snapshot,33283,48,33235,K
+250,C current live state,33235,0,33235,K
+250,C source last 1.5s continuously fresh,33235,64,33171,K
+250,C features over 10s within 5s freshness,33171,0,33171,K
+250,target continuous session,33171,0,33171,K
+250,target endpoints,33171,177,32994,K
+500,eligible grid,36000,0,36000,K
+500,history 11 seconds and data end,36000,11,35989,K
+500,clock and scheduler mask,35989,681,35308,K
+500,K session and snapshot,35308,2,35306,K
+500,K current live state,35306,20,35286,K
+500,K source last 1.5s continuously fresh,35286,1980,33306,K
+500,K features over 10s within 5s freshness,33306,0,33306,K
+500,P session and snapshot,33306,0,33306,K
+500,P current live state,33306,0,33306,K
+500,P source last 1.5s continuously fresh,33306,39,33267,K
+500,P features over 10s within 5s freshness,33267,0,33267,K
+500,C session and snapshot,33267,48,33219,K
+500,C current live state,33219,0,33219,K
+500,C source last 1.5s continuously fresh,33219,64,33155,K
+500,C features over 10s within 5s freshness,33155,0,33155,K
+500,target continuous session,33155,0,33155,K
+500,target endpoints,33155,262,32893,K
+1000,eligible grid,36000,0,36000,K
+1000,history 11 seconds and data end,36000,12,35988,K
+1000,clock and scheduler mask,35988,707,35281,K
+1000,K session and snapshot,35281,2,35279,K
+1000,K current live state,35279,20,35259,K
+1000,K source last 1.5s continuously fresh,35259,1979,33280,K
+1000,K features over 10s within 5s freshness,33280,0,33280,K
+1000,P session and snapshot,33280,0,33280,K
+1000,P current live state,33280,0,33280,K
+1000,P source last 1.5s continuously fresh,33280,39,33241,K
+1000,P features over 10s within 5s freshness,33241,0,33241,K
+1000,C session and snapshot,33241,47,33194,K
+1000,C current live state,33194,0,33194,K
+1000,C source last 1.5s continuously fresh,33194,64,33130,K
+1000,C features over 10s within 5s freshness,33130,0,33130,K
+1000,target continuous session,33130,0,33130,K
+1000,target endpoints,33130,269,32861,K
+2000,eligible grid,36000,0,36000,K
+2000,history 11 seconds and data end,36000,13,35987,K
+2000,clock and scheduler mask,35987,762,35225,K
+2000,K session and snapshot,35225,2,35223,K
+2000,K current live state,35223,20,35203,K
+2000,K source last 1.5s continuously fresh,35203,1973,33230,K
+2000,K features over 10s within 5s freshness,33230,0,33230,K
+2000,P session and snapshot,33230,0,33230,K
+2000,P current live state,33230,0,33230,K
+2000,P source last 1.5s continuously fresh,33230,39,33191,K
+2000,P features over 10s within 5s freshness,33191,0,33191,K
+2000,C session and snapshot,33191,46,33145,K
+2000,C current live state,33145,0,33145,K
+2000,C source last 1.5s continuously fresh,33145,64,33081,K
+2000,C features over 10s within 5s freshness,33081,0,33081,K
+2000,target continuous session,33081,0,33081,K
+2000,target endpoints,33081,276,32805,K
+5000,eligible grid,36000,0,36000,K
+5000,history 11 seconds and data end,36000,16,35984,K
+5000,clock and scheduler mask,35984,924,35060,K
+5000,K session and snapshot,35060,2,35058,K
+5000,K current live state,35058,20,35038,K
+5000,K source last 1.5s continuously fresh,35038,1966,33072,K
+5000,K features over 10s within 5s freshness,33072,0,33072,K
+5000,P session and snapshot,33072,0,33072,K
+5000,P current live state,33072,0,33072,K
+5000,P source last 1.5s continuously fresh,33072,39,33033,K
+5000,P features over 10s within 5s freshness,33033,0,33033,K
+5000,C session and snapshot,33033,45,32988,K
+5000,C current live state,32988,0,32988,K
+5000,C source last 1.5s continuously fresh,32988,64,32924,K
+5000,C features over 10s within 5s freshness,32924,0,32924,K
+5000,target continuous session,32924,0,32924,K
+5000,target endpoints,32924,289,32635,K
+strict5000,eligible grid,36000,0,36000,K
+strict5000,history 11 seconds and data end,36000,16,35984,K
+strict5000,clock and scheduler mask,35984,924,35060,K
+strict5000,K session and snapshot,35060,2,35058,K
+strict5000,K current live state,35058,20,35038,K
+strict5000,K source last 1.5s continuously fresh,35038,1966,33072,K
+strict5000,K features over 10s within 5s freshness,33072,0,33072,K
+strict5000,P session and snapshot,33072,0,33072,K
+strict5000,P current live state,33072,0,33072,K
+strict5000,P source last 1.5s continuously fresh,33072,39,33033,K
+strict5000,P features over 10s within 5s freshness,33033,0,33033,K
+strict5000,C session and snapshot,33033,45,32988,K
+strict5000,C current live state,32988,0,32988,K
+strict5000,C source last 1.5s continuously fresh,32988,64,32924,K
+strict5000,C features over 10s within 5s freshness,32924,0,32924,K
+strict5000,target continuous session,32924,0,32924,K
+strict5000,target endpoints,32924,289,32635,K
+strict5000,target no interior stale interval,32635,4166,28469,K
+strict5000,eligible grid,36000,0,36000,K
+strict5000,history 11 seconds and data end,36000,16,35984,K
+strict5000,clock and scheduler mask,35984,924,35060,K
+strict5000,K session and snapshot,35060,2,35058,K
+strict5000,K current live state,35058,20,35038,K
+strict5000,K source last 1.5s continuously fresh,35038,1966,33072,K
+strict5000,K features over 10s within 5s freshness,33072,0,33072,K
+strict5000,P session and snapshot,33072,0,33072,K
+strict5000,P current live state,33072,0,33072,K
+strict5000,P source last 1.5s continuously fresh,33072,39,33033,K
+strict5000,P features over 10s within 5s freshness,33033,0,33033,K
+strict5000,C session and snapshot,33033,45,32988,K
+strict5000,C current live state,32988,0,32988,K
+strict5000,C source last 1.5s continuously fresh,32988,64,32924,K
+strict5000,C features over 10s within 5s freshness,32924,0,32924,K
+strict5000,target continuous session,32924,0,32924,K
+strict5000,target endpoints,32924,289,32635,K
+strict5000,target no interior stale interval,32635,4166,28469,K
+past_only,eligible grid,36000,0,36000,K
+past_only,history 11 seconds and data end,36000,11,35989,K
+past_only,clock and scheduler mask,35989,652,35337,K
+past_only,K session and snapshot,35337,2,35335,K
+past_only,K current live state,35335,20,35315,K
+past_only,K source last 1.5s continuously fresh,35315,1982,33333,K
+past_only,K features over 10s within 5s freshness,33333,0,33333,K
+past_only,P session and snapshot,33333,0,33333,K
+past_only,P current live state,33333,0,33333,K
+past_only,P source last 1.5s continuously fresh,33333,39,33294,K
+past_only,P features over 10s within 5s freshness,33294,0,33294,K
+past_only,C session and snapshot,33294,48,33246,K
+past_only,C current live state,33246,0,33246,K
+past_only,C source last 1.5s continuously fresh,33246,64,33182,K
+past_only,C features over 10s within 5s freshness,33182,0,33182,K
+past_only,target continuous session,33182,0,33182,K
+past_only,target endpoints,33182,0,33182,K
+10000,eligible grid,36000,0,36000,K
+10000,history 11 seconds and data end,36000,21,35979,K
+10000,clock and scheduler mask,35979,1193,34786,K
+10000,K session and snapshot,34786,2,34784,K
+10000,K current live state,34784,20,34764,K
+10000,K source last 1.5s continuously fresh,34764,1950,32814,K
+10000,K features over 10s within 5s freshness,32814,0,32814,K
+10000,P session and snapshot,32814,0,32814,K
+10000,P current live state,32814,0,32814,K
+10000,P source last 1.5s continuously fresh,32814,39,32775,K
+10000,P features over 10s within 5s freshness,32775,0,32775,K
+10000,C session and snapshot,32775,45,32730,K
+10000,C current live state,32730,0,32730,K
+10000,C source last 1.5s continuously fresh,32730,64,32666,K
+10000,C features over 10s within 5s freshness,32666,0,32666,K
+10000,target continuous session,32666,0,32666,K
+10000,target endpoints,32666,297,32369,K
+15000,eligible grid,36000,0,36000,K
+15000,history 11 seconds and data end,36000,26,35974,K
+15000,clock and scheduler mask,35974,1458,34516,K
+15000,K session and snapshot,34516,2,34514,K
+15000,K current live state,34514,20,34494,K
+15000,K source last 1.5s continuously fresh,34494,1939,32555,K
+15000,K features over 10s within 5s freshness,32555,0,32555,K
+15000,P session and snapshot,32555,0,32555,K
+15000,P current live state,32555,0,32555,K
+15000,P source last 1.5s continuously fresh,32555,39,32516,K
+15000,P features over 10s within 5s freshness,32516,0,32516,K
+15000,C session and snapshot,32516,45,32471,K
+15000,C current live state,32471,0,32471,K
+15000,C source last 1.5s continuously fresh,32471,64,32407,K
+15000,C features over 10s within 5s freshness,32407,0,32407,K
+15000,target continuous session,32407,0,32407,K
+15000,target endpoints,32407,310,32097,K
+30000,eligible grid,36000,0,36000,K
+30000,history 11 seconds and data end,36000,41,35959,K
+30000,clock and scheduler mask,35959,2248,33711,K
+30000,K session and snapshot,33711,2,33709,K
+30000,K current live state,33709,20,33689,K
+30000,K source last 1.5s continuously fresh,33689,1902,31787,K
+30000,K features over 10s within 5s freshness,31787,0,31787,K
+30000,P session and snapshot,31787,0,31787,K
+30000,P current live state,31787,0,31787,K
+30000,P source last 1.5s continuously fresh,31787,39,31748,K
+30000,P features over 10s within 5s freshness,31748,0,31748,K
+30000,C session and snapshot,31748,45,31703,K
+30000,C current live state,31703,0,31703,K
+30000,C source last 1.5s continuously fresh,31703,61,31642,K
+30000,C features over 10s within 5s freshness,31642,0,31642,K
+30000,target continuous session,31642,0,31642,K
+30000,target endpoints,31642,309,31333,K
+strict30000,eligible grid,36000,0,36000,K
+strict30000,history 11 seconds and data end,36000,41,35959,K
+strict30000,clock and scheduler mask,35959,2248,33711,K
+strict30000,K session and snapshot,33711,2,33709,K
+strict30000,K current live state,33709,20,33689,K
+strict30000,K source last 1.5s continuously fresh,33689,1902,31787,K
+strict30000,K features over 10s within 5s freshness,31787,0,31787,K
+strict30000,P session and snapshot,31787,0,31787,K
+strict30000,P current live state,31787,0,31787,K
+strict30000,P source last 1.5s continuously fresh,31787,39,31748,K
+strict30000,P features over 10s within 5s freshness,31748,0,31748,K
+strict30000,C session and snapshot,31748,45,31703,K
+strict30000,C current live state,31703,0,31703,K
+strict30000,C source last 1.5s continuously fresh,31703,61,31642,K
+strict30000,C features over 10s within 5s freshness,31642,0,31642,K
+strict30000,target continuous session,31642,0,31642,K
+strict30000,target endpoints,31642,309,31333,K
+strict30000,target no interior stale interval,31333,15862,15471,K
+strict30000,eligible grid,36000,0,36000,K
+strict30000,history 11 seconds and data end,36000,41,35959,K
+strict30000,clock and scheduler mask,35959,2248,33711,K
+strict30000,K session and snapshot,33711,2,33709,K
+strict30000,K current live state,33709,20,33689,K
+strict30000,K source last 1.5s continuously fresh,33689,1902,31787,K
+strict30000,K features over 10s within 5s freshness,31787,0,31787,K
+strict30000,P session and snapshot,31787,0,31787,K
+strict30000,P current live state,31787,0,31787,K
+strict30000,P source last 1.5s continuously fresh,31787,39,31748,K
+strict30000,P features over 10s within 5s freshness,31748,0,31748,K
+strict30000,C session and snapshot,31748,45,31703,K
+strict30000,C current live state,31703,0,31703,K
+strict30000,C source last 1.5s continuously fresh,31703,61,31642,K
+strict30000,C features over 10s within 5s freshness,31642,0,31642,K
+strict30000,target continuous session,31642,0,31642,K
+strict30000,target endpoints,31642,309,31333,K
+strict30000,target no interior stale interval,31333,15862,15471,K
+60000,eligible grid,36000,0,36000,K
+60000,history 11 seconds and data end,36000,71,35929,K
+60000,clock and scheduler mask,35929,3729,32200,K
+60000,K session and snapshot,32200,2,32198,K
+60000,K current live state,32198,20,32178,K
+60000,K source last 1.5s continuously fresh,32178,1819,30359,K
+60000,K features over 10s within 5s freshness,30359,0,30359,K
+60000,P session and snapshot,30359,0,30359,K
+60000,P current live state,30359,0,30359,K
+60000,P source last 1.5s continuously fresh,30359,38,30321,K
+60000,P features over 10s within 5s freshness,30321,0,30321,K
+60000,C session and snapshot,30321,45,30276,K
+60000,C current live state,30276,0,30276,K
+60000,C source last 1.5s continuously fresh,30276,59,30217,K
+60000,C features over 10s within 5s freshness,30217,0,30217,K
+60000,target continuous session,30217,0,30217,K
+60000,target endpoints,30217,304,29913,K
+100,eligible grid,36000,0,36000,P
+100,history 11 seconds and data end,36000,11,35989,P
+100,clock and scheduler mask,35989,657,35332,P
+100,K session and snapshot,35332,2,35330,P
+100,K current live state,35330,20,35310,P
+100,K source last 1.5s continuously fresh,35310,1981,33329,P
+100,K features over 10s within 5s freshness,33329,0,33329,P
+100,P session and snapshot,33329,0,33329,P
+100,P current live state,33329,0,33329,P
+100,P source last 1.5s continuously fresh,33329,39,33290,P
+100,P features over 10s within 5s freshness,33290,0,33290,P
+100,C session and snapshot,33290,48,33242,P
+100,C current live state,33242,0,33242,P
+100,C source last 1.5s continuously fresh,33242,64,33178,P
+100,C features over 10s within 5s freshness,33178,0,33178,P
+100,target continuous session,33178,0,33178,P
+100,target endpoints,33178,5,33173,P
+250,eligible grid,36000,0,36000,P
+250,history 11 seconds and data end,36000,11,35989,P
+250,clock and scheduler mask,35989,664,35325,P
+250,K session and snapshot,35325,2,35323,P
+250,K current live state,35323,20,35303,P
+250,K source last 1.5s continuously fresh,35303,1981,33322,P
+250,K features over 10s within 5s freshness,33322,0,33322,P
+250,P session and snapshot,33322,0,33322,P
+250,P current live state,33322,0,33322,P
+250,P source last 1.5s continuously fresh,33322,39,33283,P
+250,P features over 10s within 5s freshness,33283,0,33283,P
+250,C session and snapshot,33283,48,33235,P
+250,C current live state,33235,0,33235,P
+250,C source last 1.5s continuously fresh,33235,64,33171,P
+250,C features over 10s within 5s freshness,33171,0,33171,P
+250,target continuous session,33171,0,33171,P
+250,target endpoints,33171,6,33165,P
+500,eligible grid,36000,0,36000,P
+500,history 11 seconds and data end,36000,11,35989,P
+500,clock and scheduler mask,35989,681,35308,P
+500,K session and snapshot,35308,2,35306,P
+500,K current live state,35306,20,35286,P
+500,K source last 1.5s continuously fresh,35286,1980,33306,P
+500,K features over 10s within 5s freshness,33306,0,33306,P
+500,P session and snapshot,33306,0,33306,P
+500,P current live state,33306,0,33306,P
+500,P source last 1.5s continuously fresh,33306,39,33267,P
+500,P features over 10s within 5s freshness,33267,0,33267,P
+500,C session and snapshot,33267,48,33219,P
+500,C current live state,33219,0,33219,P
+500,C source last 1.5s continuously fresh,33219,64,33155,P
+500,C features over 10s within 5s freshness,33155,0,33155,P
+500,target continuous session,33155,0,33155,P
+500,target endpoints,33155,7,33148,P
+1000,eligible grid,36000,0,36000,P
+1000,history 11 seconds and data end,36000,12,35988,P
+1000,clock and scheduler mask,35988,707,35281,P
+1000,K session and snapshot,35281,2,35279,P
+1000,K current live state,35279,20,35259,P
+1000,K source last 1.5s continuously fresh,35259,1979,33280,P
+1000,K features over 10s within 5s freshness,33280,0,33280,P
+1000,P session and snapshot,33280,0,33280,P
+1000,P current live state,33280,0,33280,P
+1000,P source last 1.5s continuously fresh,33280,39,33241,P
+1000,P features over 10s within 5s freshness,33241,0,33241,P
+1000,C session and snapshot,33241,47,33194,P
+1000,C current live state,33194,0,33194,P
+1000,C source last 1.5s continuously fresh,33194,64,33130,P
+1000,C features over 10s within 5s freshness,33130,0,33130,P
+1000,target continuous session,33130,0,33130,P
+1000,target endpoints,33130,4,33126,P
+2000,eligible grid,36000,0,36000,P
+2000,history 11 seconds and data end,36000,13,35987,P
+2000,clock and scheduler mask,35987,762,35225,P
+2000,K session and snapshot,35225,2,35223,P
+2000,K current live state,35223,20,35203,P
+2000,K source last 1.5s continuously fresh,35203,1973,33230,P
+2000,K features over 10s within 5s freshness,33230,0,33230,P
+2000,P session and snapshot,33230,0,33230,P
+2000,P current live state,33230,0,33230,P
+2000,P source last 1.5s continuously fresh,33230,39,33191,P
+2000,P features over 10s within 5s freshness,33191,0,33191,P
+2000,C session and snapshot,33191,46,33145,P
+2000,C current live state,33145,0,33145,P
+2000,C source last 1.5s continuously fresh,33145,64,33081,P
+2000,C features over 10s within 5s freshness,33081,0,33081,P
+2000,target continuous session,33081,0,33081,P
+2000,target endpoints,33081,5,33076,P
+5000,eligible grid,36000,0,36000,P
+5000,history 11 seconds and data end,36000,16,35984,P
+5000,clock and scheduler mask,35984,924,35060,P
+5000,K session and snapshot,35060,2,35058,P
+5000,K current live state,35058,20,35038,P
+5000,K source last 1.5s continuously fresh,35038,1966,33072,P
+5000,K features over 10s within 5s freshness,33072,0,33072,P
+5000,P session and snapshot,33072,0,33072,P
+5000,P current live state,33072,0,33072,P
+5000,P source last 1.5s continuously fresh,33072,39,33033,P
+5000,P features over 10s within 5s freshness,33033,0,33033,P
+5000,C session and snapshot,33033,45,32988,P
+5000,C current live state,32988,0,32988,P
+5000,C source last 1.5s continuously fresh,32988,64,32924,P
+5000,C features over 10s within 5s freshness,32924,0,32924,P
+5000,target continuous session,32924,0,32924,P
+5000,target endpoints,32924,9,32915,P
+strict5000,eligible grid,36000,0,36000,P
+strict5000,history 11 seconds and data end,36000,16,35984,P
+strict5000,clock and scheduler mask,35984,924,35060,P
+strict5000,K session and snapshot,35060,2,35058,P
+strict5000,K current live state,35058,20,35038,P
+strict5000,K source last 1.5s continuously fresh,35038,1966,33072,P
+strict5000,K features over 10s within 5s freshness,33072,0,33072,P
+strict5000,P session and snapshot,33072,0,33072,P
+strict5000,P current live state,33072,0,33072,P
+strict5000,P source last 1.5s continuously fresh,33072,39,33033,P
+strict5000,P features over 10s within 5s freshness,33033,0,33033,P
+strict5000,C session and snapshot,33033,45,32988,P
+strict5000,C current live state,32988,0,32988,P
+strict5000,C source last 1.5s continuously fresh,32988,64,32924,P
+strict5000,C features over 10s within 5s freshness,32924,0,32924,P
+strict5000,target continuous session,32924,0,32924,P
+strict5000,target endpoints,32924,9,32915,P
+strict5000,target no interior stale interval,32915,141,32774,P
+strict5000,eligible grid,36000,0,36000,P
+strict5000,history 11 seconds and data end,36000,16,35984,P
+strict5000,clock and scheduler mask,35984,924,35060,P
+strict5000,K session and snapshot,35060,2,35058,P
+strict5000,K current live state,35058,20,35038,P
+strict5000,K source last 1.5s continuously fresh,35038,1966,33072,P
+strict5000,K features over 10s within 5s freshness,33072,0,33072,P
+strict5000,P session and snapshot,33072,0,33072,P
+strict5000,P current live state,33072,0,33072,P
+strict5000,P source last 1.5s continuously fresh,33072,39,33033,P
+strict5000,P features over 10s within 5s freshness,33033,0,33033,P
+strict5000,C session and snapshot,33033,45,32988,P
+strict5000,C current live state,32988,0,32988,P
+strict5000,C source last 1.5s continuously fresh,32988,64,32924,P
+strict5000,C features over 10s within 5s freshness,32924,0,32924,P
+strict5000,target continuous session,32924,0,32924,P
+strict5000,target endpoints,32924,9,32915,P
+strict5000,target no interior stale interval,32915,141,32774,P
+past_only,eligible grid,36000,0,36000,P
+past_only,history 11 seconds and data end,36000,11,35989,P
+past_only,clock and scheduler mask,35989,652,35337,P
+past_only,K session and snapshot,35337,2,35335,P
+past_only,K current live state,35335,20,35315,P
+past_only,K source last 1.5s continuously fresh,35315,1982,33333,P
+past_only,K features over 10s within 5s freshness,33333,0,33333,P
+past_only,P session and snapshot,33333,0,33333,P
+past_only,P current live state,33333,0,33333,P
+past_only,P source last 1.5s continuously fresh,33333,39,33294,P
+past_only,P features over 10s within 5s freshness,33294,0,33294,P
+past_only,C session and snapshot,33294,48,33246,P
+past_only,C current live state,33246,0,33246,P
+past_only,C source last 1.5s continuously fresh,33246,64,33182,P
+past_only,C features over 10s within 5s freshness,33182,0,33182,P
+past_only,target continuous session,33182,0,33182,P
+past_only,target endpoints,33182,0,33182,P
+10000,eligible grid,36000,0,36000,P
+10000,history 11 seconds and data end,36000,21,35979,P
+10000,clock and scheduler mask,35979,1193,34786,P
+10000,K session and snapshot,34786,2,34784,P
+10000,K current live state,34784,20,34764,P
+10000,K source last 1.5s continuously fresh,34764,1950,32814,P
+10000,K features over 10s within 5s freshness,32814,0,32814,P
+10000,P session and snapshot,32814,0,32814,P
+10000,P current live state,32814,0,32814,P
+10000,P source last 1.5s continuously fresh,32814,39,32775,P
+10000,P features over 10s within 5s freshness,32775,0,32775,P
+10000,C session and snapshot,32775,45,32730,P
+10000,C current live state,32730,0,32730,P
+10000,C source last 1.5s continuously fresh,32730,64,32666,P
+10000,C features over 10s within 5s freshness,32666,0,32666,P
+10000,target continuous session,32666,0,32666,P
+10000,target endpoints,32666,14,32652,P
+15000,eligible grid,36000,0,36000,P
+15000,history 11 seconds and data end,36000,26,35974,P
+15000,clock and scheduler mask,35974,1458,34516,P
+15000,K session and snapshot,34516,2,34514,P
+15000,K current live state,34514,20,34494,P
+15000,K source last 1.5s continuously fresh,34494,1939,32555,P
+15000,K features over 10s within 5s freshness,32555,0,32555,P
+15000,P session and snapshot,32555,0,32555,P
+15000,P current live state,32555,0,32555,P
+15000,P source last 1.5s continuously fresh,32555,39,32516,P
+15000,P features over 10s within 5s freshness,32516,0,32516,P
+15000,C session and snapshot,32516,45,32471,P
+15000,C current live state,32471,0,32471,P
+15000,C source last 1.5s continuously fresh,32471,64,32407,P
+15000,C features over 10s within 5s freshness,32407,0,32407,P
+15000,target continuous session,32407,0,32407,P
+15000,target endpoints,32407,16,32391,P
+30000,eligible grid,36000,0,36000,P
+30000,history 11 seconds and data end,36000,41,35959,P
+30000,clock and scheduler mask,35959,2248,33711,P
+30000,K session and snapshot,33711,2,33709,P
+30000,K current live state,33709,20,33689,P
+30000,K source last 1.5s continuously fresh,33689,1902,31787,P
+30000,K features over 10s within 5s freshness,31787,0,31787,P
+30000,P session and snapshot,31787,0,31787,P
+30000,P current live state,31787,0,31787,P
+30000,P source last 1.5s continuously fresh,31787,39,31748,P
+30000,P features over 10s within 5s freshness,31748,0,31748,P
+30000,C session and snapshot,31748,45,31703,P
+30000,C current live state,31703,0,31703,P
+30000,C source last 1.5s continuously fresh,31703,61,31642,P
+30000,C features over 10s within 5s freshness,31642,0,31642,P
+30000,target continuous session,31642,0,31642,P
+30000,target endpoints,31642,22,31620,P
+strict30000,eligible grid,36000,0,36000,P
+strict30000,history 11 seconds and data end,36000,41,35959,P
+strict30000,clock and scheduler mask,35959,2248,33711,P
+strict30000,K session and snapshot,33711,2,33709,P
+strict30000,K current live state,33709,20,33689,P
+strict30000,K source last 1.5s continuously fresh,33689,1902,31787,P
+strict30000,K features over 10s within 5s freshness,31787,0,31787,P
+strict30000,P session and snapshot,31787,0,31787,P
+strict30000,P current live state,31787,0,31787,P
+strict30000,P source last 1.5s continuously fresh,31787,39,31748,P
+strict30000,P features over 10s within 5s freshness,31748,0,31748,P
+strict30000,C session and snapshot,31748,45,31703,P
+strict30000,C current live state,31703,0,31703,P
+strict30000,C source last 1.5s continuously fresh,31703,61,31642,P
+strict30000,C features over 10s within 5s freshness,31642,0,31642,P
+strict30000,target continuous session,31642,0,31642,P
+strict30000,target endpoints,31642,22,31620,P
+strict30000,target no interior stale interval,31620,787,30833,P
+strict30000,eligible grid,36000,0,36000,P
+strict30000,history 11 seconds and data end,36000,41,35959,P
+strict30000,clock and scheduler mask,35959,2248,33711,P
+strict30000,K session and snapshot,33711,2,33709,P
+strict30000,K current live state,33709,20,33689,P
+strict30000,K source last 1.5s continuously fresh,33689,1902,31787,P
+strict30000,K features over 10s within 5s freshness,31787,0,31787,P
+strict30000,P session and snapshot,31787,0,31787,P
+strict30000,P current live state,31787,0,31787,P
+strict30000,P source last 1.5s continuously fresh,31787,39,31748,P
+strict30000,P features over 10s within 5s freshness,31748,0,31748,P
+strict30000,C session and snapshot,31748,45,31703,P
+strict30000,C current live state,31703,0,31703,P
+strict30000,C source last 1.5s continuously fresh,31703,61,31642,P
+strict30000,C features over 10s within 5s freshness,31642,0,31642,P
+strict30000,target continuous session,31642,0,31642,P
+strict30000,target endpoints,31642,22,31620,P
+strict30000,target no interior stale interval,31620,787,30833,P
+60000,eligible grid,36000,0,36000,P
+60000,history 11 seconds and data end,36000,71,35929,P
+60000,clock and scheduler mask,35929,3729,32200,P
+60000,K session and snapshot,32200,2,32198,P
+60000,K current live state,32198,20,32178,P
+60000,K source last 1.5s continuously fresh,32178,1819,30359,P
+60000,K features over 10s within 5s freshness,30359,0,30359,P
+60000,P session and snapshot,30359,0,30359,P
+60000,P current live state,30359,0,30359,P
+60000,P source last 1.5s continuously fresh,30359,38,30321,P
+60000,P features over 10s within 5s freshness,30321,0,30321,P
+60000,C session and snapshot,30321,45,30276,P
+60000,C current live state,30276,0,30276,P
+60000,C source last 1.5s continuously fresh,30276,59,30217,P
+60000,C features over 10s within 5s freshness,30217,0,30217,P
+60000,target continuous session,30217,0,30217,P
+60000,target endpoints,30217,22,30195,P
+100,eligible grid,36000,0,36000,C
+100,history 11 seconds and data end,36000,11,35989,C
+100,clock and scheduler mask,35989,657,35332,C
+100,K session and snapshot,35332,2,35330,C
+100,K current live state,35330,20,35310,C
+100,K source last 1.5s continuously fresh,35310,1981,33329,C
+100,K features over 10s within 5s freshness,33329,0,33329,C
+100,P session and snapshot,33329,0,33329,C
+100,P current live state,33329,0,33329,C
+100,P source last 1.5s continuously fresh,33329,39,33290,C
+100,P features over 10s within 5s freshness,33290,0,33290,C
+100,C session and snapshot,33290,48,33242,C
+100,C current live state,33242,0,33242,C
+100,C source last 1.5s continuously fresh,33242,64,33178,C
+100,C features over 10s within 5s freshness,33178,0,33178,C
+100,target continuous session,33178,0,33178,C
+100,target endpoints,33178,6,33172,C
+250,eligible grid,36000,0,36000,C
+250,history 11 seconds and data end,36000,11,35989,C
+250,clock and scheduler mask,35989,664,35325,C
+250,K session and snapshot,35325,2,35323,C
+250,K current live state,35323,20,35303,C
+250,K source last 1.5s continuously fresh,35303,1981,33322,C
+250,K features over 10s within 5s freshness,33322,0,33322,C
+250,P session and snapshot,33322,0,33322,C
+250,P current live state,33322,0,33322,C
+250,P source last 1.5s continuously fresh,33322,39,33283,C
+250,P features over 10s within 5s freshness,33283,0,33283,C
+250,C session and snapshot,33283,48,33235,C
+250,C current live state,33235,0,33235,C
+250,C source last 1.5s continuously fresh,33235,64,33171,C
+250,C features over 10s within 5s freshness,33171,0,33171,C
+250,target continuous session,33171,0,33171,C
+250,target endpoints,33171,12,33159,C
+500,eligible grid,36000,0,36000,C
+500,history 11 seconds and data end,36000,11,35989,C
+500,clock and scheduler mask,35989,681,35308,C
+500,K session and snapshot,35308,2,35306,C
+500,K current live state,35306,20,35286,C
+500,K source last 1.5s continuously fresh,35286,1980,33306,C
+500,K features over 10s within 5s freshness,33306,0,33306,C
+500,P session and snapshot,33306,0,33306,C
+500,P current live state,33306,0,33306,C
+500,P source last 1.5s continuously fresh,33306,39,33267,C
+500,P features over 10s within 5s freshness,33267,0,33267,C
+500,C session and snapshot,33267,48,33219,C
+500,C current live state,33219,0,33219,C
+500,C source last 1.5s continuously fresh,33219,64,33155,C
+500,C features over 10s within 5s freshness,33155,0,33155,C
+500,target continuous session,33155,0,33155,C
+500,target endpoints,33155,12,33143,C
+1000,eligible grid,36000,0,36000,C
+1000,history 11 seconds and data end,36000,12,35988,C
+1000,clock and scheduler mask,35988,707,35281,C
+1000,K session and snapshot,35281,2,35279,C
+1000,K current live state,35279,20,35259,C
+1000,K source last 1.5s continuously fresh,35259,1979,33280,C
+1000,K features over 10s within 5s freshness,33280,0,33280,C
+1000,P session and snapshot,33280,0,33280,C
+1000,P current live state,33280,0,33280,C
+1000,P source last 1.5s continuously fresh,33280,39,33241,C
+1000,P features over 10s within 5s freshness,33241,0,33241,C
+1000,C session and snapshot,33241,47,33194,C
+1000,C current live state,33194,0,33194,C
+1000,C source last 1.5s continuously fresh,33194,64,33130,C
+1000,C features over 10s within 5s freshness,33130,0,33130,C
+1000,target continuous session,33130,2,33128,C
+1000,target endpoints,33128,6,33122,C
+2000,eligible grid,36000,0,36000,C
+2000,history 11 seconds and data end,36000,13,35987,C
+2000,clock and scheduler mask,35987,762,35225,C
+2000,K session and snapshot,35225,2,35223,C
+2000,K current live state,35223,20,35203,C
+2000,K source last 1.5s continuously fresh,35203,1973,33230,C
+2000,K features over 10s within 5s freshness,33230,0,33230,C
+2000,P session and snapshot,33230,0,33230,C
+2000,P current live state,33230,0,33230,C
+2000,P source last 1.5s continuously fresh,33230,39,33191,C
+2000,P features over 10s within 5s freshness,33191,0,33191,C
+2000,C session and snapshot,33191,46,33145,C
+2000,C current live state,33145,0,33145,C
+2000,C source last 1.5s continuously fresh,33145,64,33081,C
+2000,C features over 10s within 5s freshness,33081,0,33081,C
+2000,target continuous session,33081,5,33076,C
+2000,target endpoints,33076,7,33069,C
+5000,eligible grid,36000,0,36000,C
+5000,history 11 seconds and data end,36000,16,35984,C
+5000,clock and scheduler mask,35984,924,35060,C
+5000,K session and snapshot,35060,2,35058,C
+5000,K current live state,35058,20,35038,C
+5000,K source last 1.5s continuously fresh,35038,1966,33072,C
+5000,K features over 10s within 5s freshness,33072,0,33072,C
+5000,P session and snapshot,33072,0,33072,C
+5000,P current live state,33072,0,33072,C
+5000,P source last 1.5s continuously fresh,33072,39,33033,C
+5000,P features over 10s within 5s freshness,33033,0,33033,C
+5000,C session and snapshot,33033,45,32988,C
+5000,C current live state,32988,0,32988,C
+5000,C source last 1.5s continuously fresh,32988,64,32924,C
+5000,C features over 10s within 5s freshness,32924,0,32924,C
+5000,target continuous session,32924,11,32913,C
+5000,target endpoints,32913,13,32900,C
+strict5000,eligible grid,36000,0,36000,C
+strict5000,history 11 seconds and data end,36000,16,35984,C
+strict5000,clock and scheduler mask,35984,924,35060,C
+strict5000,K session and snapshot,35060,2,35058,C
+strict5000,K current live state,35058,20,35038,C
+strict5000,K source last 1.5s continuously fresh,35038,1966,33072,C
+strict5000,K features over 10s within 5s freshness,33072,0,33072,C
+strict5000,P session and snapshot,33072,0,33072,C
+strict5000,P current live state,33072,0,33072,C
+strict5000,P source last 1.5s continuously fresh,33072,39,33033,C
+strict5000,P features over 10s within 5s freshness,33033,0,33033,C
+strict5000,C session and snapshot,33033,45,32988,C
+strict5000,C current live state,32988,0,32988,C
+strict5000,C source last 1.5s continuously fresh,32988,64,32924,C
+strict5000,C features over 10s within 5s freshness,32924,0,32924,C
+strict5000,target continuous session,32924,11,32913,C
+strict5000,target endpoints,32913,13,32900,C
+strict5000,target no interior stale interval,32900,184,32716,C
+strict5000,eligible grid,36000,0,36000,C
+strict5000,history 11 seconds and data end,36000,16,35984,C
+strict5000,clock and scheduler mask,35984,924,35060,C
+strict5000,K session and snapshot,35060,2,35058,C
+strict5000,K current live state,35058,20,35038,C
+strict5000,K source last 1.5s continuously fresh,35038,1966,33072,C
+strict5000,K features over 10s within 5s freshness,33072,0,33072,C
+strict5000,P session and snapshot,33072,0,33072,C
+strict5000,P current live state,33072,0,33072,C
+strict5000,P source last 1.5s continuously fresh,33072,39,33033,C
+strict5000,P features over 10s within 5s freshness,33033,0,33033,C
+strict5000,C session and snapshot,33033,45,32988,C
+strict5000,C current live state,32988,0,32988,C
+strict5000,C source last 1.5s continuously fresh,32988,64,32924,C
+strict5000,C features over 10s within 5s freshness,32924,0,32924,C
+strict5000,target continuous session,32924,11,32913,C
+strict5000,target endpoints,32913,13,32900,C
+strict5000,target no interior stale interval,32900,184,32716,C
+past_only,eligible grid,36000,0,36000,C
+past_only,history 11 seconds and data end,36000,11,35989,C
+past_only,clock and scheduler mask,35989,652,35337,C
+past_only,K session and snapshot,35337,2,35335,C
+past_only,K current live state,35335,20,35315,C
+past_only,K source last 1.5s continuously fresh,35315,1982,33333,C
+past_only,K features over 10s within 5s freshness,33333,0,33333,C
+past_only,P session and snapshot,33333,0,33333,C
+past_only,P current live state,33333,0,33333,C
+past_only,P source last 1.5s continuously fresh,33333,39,33294,C
+past_only,P features over 10s within 5s freshness,33294,0,33294,C
+past_only,C session and snapshot,33294,48,33246,C
+past_only,C current live state,33246,0,33246,C
+past_only,C source last 1.5s continuously fresh,33246,64,33182,C
+past_only,C features over 10s within 5s freshness,33182,0,33182,C
+past_only,target continuous session,33182,0,33182,C
+past_only,target endpoints,33182,0,33182,C
+10000,eligible grid,36000,0,36000,C
+10000,history 11 seconds and data end,36000,21,35979,C
+10000,clock and scheduler mask,35979,1193,34786,C
+10000,K session and snapshot,34786,2,34784,C
+10000,K current live state,34784,20,34764,C
+10000,K source last 1.5s continuously fresh,34764,1950,32814,C
+10000,K features over 10s within 5s freshness,32814,0,32814,C
+10000,P session and snapshot,32814,0,32814,C
+10000,P current live state,32814,0,32814,C
+10000,P source last 1.5s continuously fresh,32814,39,32775,C
+10000,P features over 10s within 5s freshness,32775,0,32775,C
+10000,C session and snapshot,32775,45,32730,C
+10000,C current live state,32730,0,32730,C
+10000,C source last 1.5s continuously fresh,32730,64,32666,C
+10000,C features over 10s within 5s freshness,32666,0,32666,C
+10000,target continuous session,32666,25,32641,C
+10000,target endpoints,32641,17,32624,C
+15000,eligible grid,36000,0,36000,C
+15000,history 11 seconds and data end,36000,26,35974,C
+15000,clock and scheduler mask,35974,1458,34516,C
+15000,K session and snapshot,34516,2,34514,C
+15000,K current live state,34514,20,34494,C
+15000,K source last 1.5s continuously fresh,34494,1939,32555,C
+15000,K features over 10s within 5s freshness,32555,0,32555,C
+15000,P session and snapshot,32555,0,32555,C
+15000,P current live state,32555,0,32555,C
+15000,P source last 1.5s continuously fresh,32555,39,32516,C
+15000,P features over 10s within 5s freshness,32516,0,32516,C
+15000,C session and snapshot,32516,45,32471,C
+15000,C current live state,32471,0,32471,C
+15000,C source last 1.5s continuously fresh,32471,64,32407,C
+15000,C features over 10s within 5s freshness,32407,0,32407,C
+15000,target continuous session,32407,40,32367,C
+15000,target endpoints,32367,19,32348,C
+30000,eligible grid,36000,0,36000,C
+30000,history 11 seconds and data end,36000,41,35959,C
+30000,clock and scheduler mask,35959,2248,33711,C
+30000,K session and snapshot,33711,2,33709,C
+30000,K current live state,33709,20,33689,C
+30000,K source last 1.5s continuously fresh,33689,1902,31787,C
+30000,K features over 10s within 5s freshness,31787,0,31787,C
+30000,P session and snapshot,31787,0,31787,C
+30000,P current live state,31787,0,31787,C
+30000,P source last 1.5s continuously fresh,31787,39,31748,C
+30000,P features over 10s within 5s freshness,31748,0,31748,C
+30000,C session and snapshot,31748,45,31703,C
+30000,C current live state,31703,0,31703,C
+30000,C source last 1.5s continuously fresh,31703,61,31642,C
+30000,C features over 10s within 5s freshness,31642,0,31642,C
+30000,target continuous session,31642,81,31561,C
+30000,target endpoints,31561,25,31536,C
+strict30000,eligible grid,36000,0,36000,C
+strict30000,history 11 seconds and data end,36000,41,35959,C
+strict30000,clock and scheduler mask,35959,2248,33711,C
+strict30000,K session and snapshot,33711,2,33709,C
+strict30000,K current live state,33709,20,33689,C
+strict30000,K source last 1.5s continuously fresh,33689,1902,31787,C
+strict30000,K features over 10s within 5s freshness,31787,0,31787,C
+strict30000,P session and snapshot,31787,0,31787,C
+strict30000,P current live state,31787,0,31787,C
+strict30000,P source last 1.5s continuously fresh,31787,39,31748,C
+strict30000,P features over 10s within 5s freshness,31748,0,31748,C
+strict30000,C session and snapshot,31748,45,31703,C
+strict30000,C current live state,31703,0,31703,C
+strict30000,C source last 1.5s continuously fresh,31703,61,31642,C
+strict30000,C features over 10s within 5s freshness,31642,0,31642,C
+strict30000,target continuous session,31642,81,31561,C
+strict30000,target endpoints,31561,25,31536,C
+strict30000,target no interior stale interval,31536,887,30649,C
+strict30000,eligible grid,36000,0,36000,C
+strict30000,history 11 seconds and data end,36000,41,35959,C
+strict30000,clock and scheduler mask,35959,2248,33711,C
+strict30000,K session and snapshot,33711,2,33709,C
+strict30000,K current live state,33709,20,33689,C
+strict30000,K source last 1.5s continuously fresh,33689,1902,31787,C
+strict30000,K features over 10s within 5s freshness,31787,0,31787,C
+strict30000,P session and snapshot,31787,0,31787,C
+strict30000,P current live state,31787,0,31787,C
+strict30000,P source last 1.5s continuously fresh,31787,39,31748,C
+strict30000,P features over 10s within 5s freshness,31748,0,31748,C
+strict30000,C session and snapshot,31748,45,31703,C
+strict30000,C current live state,31703,0,31703,C
+strict30000,C source last 1.5s continuously fresh,31703,61,31642,C
+strict30000,C features over 10s within 5s freshness,31642,0,31642,C
+strict30000,target continuous session,31642,81,31561,C
+strict30000,target endpoints,31561,25,31536,C
+strict30000,target no interior stale interval,31536,887,30649,C
+60000,eligible grid,36000,0,36000,C
+60000,history 11 seconds and data end,36000,71,35929,C
+60000,clock and scheduler mask,35929,3729,32200,C
+60000,K session and snapshot,32200,2,32198,C
+60000,K current live state,32198,20,32178,C
+60000,K source last 1.5s continuously fresh,32178,1819,30359,C
+60000,K features over 10s within 5s freshness,30359,0,30359,C
+60000,P session and snapshot,30359,0,30359,C
+60000,P current live state,30359,0,30359,C
+60000,P source last 1.5s continuously fresh,30359,38,30321,C
+60000,P features over 10s within 5s freshness,30321,0,30321,C
+60000,C session and snapshot,30321,45,30276,C
+60000,C current live state,30276,0,30276,C
+60000,C source last 1.5s continuously fresh,30276,59,30217,C
+60000,C features over 10s within 5s freshness,30217,0,30217,C
+60000,target continuous session,30217,155,30062,C
+60000,target endpoints,30062,25,30037,C

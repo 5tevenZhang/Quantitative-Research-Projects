@@ -1,0 +1,151 @@
+experiment,step,before,removed,remaining
+K_5000_endpoint,eligible grid,36000,0,36000
+K_5000_endpoint,segment boundaries and purge,36000,22,35978
+K_5000_endpoint,lag windows and clock steps,35978,414,35564
+K_5000_endpoint,K sessions,35564,1,35563
+K_5000_endpoint,K past freshness,35563,1993,33570
+K_5000_endpoint,P sessions,33570,1,33569
+K_5000_endpoint,P past freshness,33569,39,33530
+K_5000_endpoint,C sessions,33530,18,33512
+K_5000_endpoint,C past freshness,33512,64,33448
+K_5000_endpoint,all matched source cutoffs,33448,16,33432
+K_5000_endpoint,target resets,33432,0,33432
+K_5000_endpoint,target endpoints,33432,480,32952
+K_5000_strict,eligible grid,36000,0,36000
+K_5000_strict,segment boundaries and purge,36000,22,35978
+K_5000_strict,lag windows and clock steps,35978,414,35564
+K_5000_strict,K sessions,35564,1,35563
+K_5000_strict,K past freshness,35563,1993,33570
+K_5000_strict,P sessions,33570,1,33569
+K_5000_strict,P past freshness,33569,39,33530
+K_5000_strict,C sessions,33530,18,33512
+K_5000_strict,C past freshness,33512,64,33448
+K_5000_strict,all matched source cutoffs,33448,16,33432
+K_5000_strict,target resets,33432,0,33432
+K_5000_strict,target endpoints,33432,480,32952
+K_5000_strict,target interior quiet periods,32952,4226,28726
+K_30000_endpoint,eligible grid,36000,0,36000
+K_30000_endpoint,segment boundaries and purge,36000,97,35903
+K_30000_endpoint,lag windows and clock steps,35903,1759,34144
+K_30000_endpoint,K sessions,34144,1,34143
+K_30000_endpoint,K past freshness,34143,1927,32216
+K_30000_endpoint,P sessions,32216,1,32215
+K_30000_endpoint,P past freshness,32215,39,32176
+K_30000_endpoint,C sessions,32176,18,32158
+K_30000_endpoint,C past freshness,32158,58,32100
+K_30000_endpoint,all matched source cutoffs,32100,16,32084
+K_30000_endpoint,target resets,32084,0,32084
+K_30000_endpoint,target endpoints,32084,498,31586
+K_30000_strict,eligible grid,36000,0,36000
+K_30000_strict,segment boundaries and purge,36000,97,35903
+K_30000_strict,lag windows and clock steps,35903,1759,34144
+K_30000_strict,K sessions,34144,1,34143
+K_30000_strict,K past freshness,34143,1927,32216
+K_30000_strict,P sessions,32216,1,32215
+K_30000_strict,P past freshness,32215,39,32176
+K_30000_strict,C sessions,32176,18,32158
+K_30000_strict,C past freshness,32158,58,32100
+K_30000_strict,all matched source cutoffs,32100,16,32084
+K_30000_strict,target resets,32084,0,32084
+K_30000_strict,target endpoints,32084,498,31586
+K_30000_strict,target interior quiet periods,31586,15941,15645
+P_5000_endpoint,eligible grid,36000,0,36000
+P_5000_endpoint,segment boundaries and purge,36000,22,35978
+P_5000_endpoint,lag windows and clock steps,35978,414,35564
+P_5000_endpoint,K sessions,35564,1,35563
+P_5000_endpoint,K past freshness,35563,1993,33570
+P_5000_endpoint,P sessions,33570,1,33569
+P_5000_endpoint,P past freshness,33569,39,33530
+P_5000_endpoint,C sessions,33530,18,33512
+P_5000_endpoint,C past freshness,33512,64,33448
+P_5000_endpoint,all matched source cutoffs,33448,16,33432
+P_5000_endpoint,target resets,33432,0,33432
+P_5000_endpoint,target endpoints,33432,19,33413
+P_5000_strict,eligible grid,36000,0,36000
+P_5000_strict,segment boundaries and purge,36000,22,35978
+P_5000_strict,lag windows and clock steps,35978,414,35564
+P_5000_strict,K sessions,35564,1,35563
+P_5000_strict,K past freshness,35563,1993,33570
+P_5000_strict,P sessions,33570,1,33569
+P_5000_strict,P past freshness,33569,39,33530
+P_5000_strict,C sessions,33530,18,33512
+P_5000_strict,C past freshness,33512,64,33448
+P_5000_strict,all matched source cutoffs,33448,16,33432
+P_5000_strict,target resets,33432,0,33432
+P_5000_strict,target endpoints,33432,19,33413
+P_5000_strict,target interior quiet periods,33413,139,33274
+P_30000_endpoint,eligible grid,36000,0,36000
+P_30000_endpoint,segment boundaries and purge,36000,97,35903
+P_30000_endpoint,lag windows and clock steps,35903,1759,34144
+P_30000_endpoint,K sessions,34144,1,34143
+P_30000_endpoint,K past freshness,34143,1927,32216
+P_30000_endpoint,P sessions,32216,1,32215
+P_30000_endpoint,P past freshness,32215,39,32176
+P_30000_endpoint,C sessions,32176,18,32158
+P_30000_endpoint,C past freshness,32158,58,32100
+P_30000_endpoint,all matched source cutoffs,32100,16,32084
+P_30000_endpoint,target resets,32084,0,32084
+P_30000_endpoint,target endpoints,32084,34,32050
+P_30000_strict,eligible grid,36000,0,36000
+P_30000_strict,segment boundaries and purge,36000,97,35903
+P_30000_strict,lag windows and clock steps,35903,1759,34144
+P_30000_strict,K sessions,34144,1,34143
+P_30000_strict,K past freshness,34143,1927,32216
+P_30000_strict,P sessions,32216,1,32215
+P_30000_strict,P past freshness,32215,39,32176
+P_30000_strict,C sessions,32176,18,32158
+P_30000_strict,C past freshness,32158,58,32100
+P_30000_strict,all matched source cutoffs,32100,16,32084
+P_30000_strict,target resets,32084,0,32084
+P_30000_strict,target endpoints,32084,34,32050
+P_30000_strict,target interior quiet periods,32050,800,31250
+C_5000_endpoint,eligible grid,36000,0,36000
+C_5000_endpoint,segment boundaries and purge,36000,22,35978
+C_5000_endpoint,lag windows and clock steps,35978,414,35564
+C_5000_endpoint,K sessions,35564,1,35563
+C_5000_endpoint,K past freshness,35563,1993,33570
+C_5000_endpoint,P sessions,33570,1,33569
+C_5000_endpoint,P past freshness,33569,39,33530
+C_5000_endpoint,C sessions,33530,18,33512
+C_5000_endpoint,C past freshness,33512,64,33448
+C_5000_endpoint,all matched source cutoffs,33448,16,33432
+C_5000_endpoint,target resets,33432,12,33420
+C_5000_endpoint,target endpoints,33420,31,33389
+C_5000_strict,eligible grid,36000,0,36000
+C_5000_strict,segment boundaries and purge,36000,22,35978
+C_5000_strict,lag windows and clock steps,35978,414,35564
+C_5000_strict,K sessions,35564,1,35563
+C_5000_strict,K past freshness,35563,1993,33570
+C_5000_strict,P sessions,33570,1,33569
+C_5000_strict,P past freshness,33569,39,33530
+C_5000_strict,C sessions,33530,18,33512
+C_5000_strict,C past freshness,33512,64,33448
+C_5000_strict,all matched source cutoffs,33448,16,33432
+C_5000_strict,target resets,33432,12,33420
+C_5000_strict,target endpoints,33420,31,33389
+C_5000_strict,target interior quiet periods,33389,178,33211
+C_30000_endpoint,eligible grid,36000,0,36000
+C_30000_endpoint,segment boundaries and purge,36000,97,35903
+C_30000_endpoint,lag windows and clock steps,35903,1759,34144
+C_30000_endpoint,K sessions,34144,1,34143
+C_30000_endpoint,K past freshness,34143,1927,32216
+C_30000_endpoint,P sessions,32216,1,32215
+C_30000_endpoint,P past freshness,32215,39,32176
+C_30000_endpoint,C sessions,32176,18,32158
+C_30000_endpoint,C past freshness,32158,58,32100
+C_30000_endpoint,all matched source cutoffs,32100,16,32084
+C_30000_endpoint,target resets,32084,82,32002
+C_30000_endpoint,target endpoints,32002,45,31957
+C_30000_strict,eligible grid,36000,0,36000
+C_30000_strict,segment boundaries and purge,36000,97,35903
+C_30000_strict,lag windows and clock steps,35903,1759,34144
+C_30000_strict,K sessions,34144,1,34143
+C_30000_strict,K past freshness,34143,1927,32216
+C_30000_strict,P sessions,32216,1,32215
+C_30000_strict,P past freshness,32215,39,32176
+C_30000_strict,C sessions,32176,18,32158
+C_30000_strict,C past freshness,32158,58,32100
+C_30000_strict,all matched source cutoffs,32100,16,32084
+C_30000_strict,target resets,32084,82,32002
+C_30000_strict,target endpoints,32002,45,31957
+C_30000_strict,target interior quiet periods,31957,890,31067

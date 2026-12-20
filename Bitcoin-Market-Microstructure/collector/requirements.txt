@@ -1,2 +1,2 @@
-websockets==16.0
-pyarrow==22.0.0
+pyarrow>=17,<25
+websockets>=14,<17

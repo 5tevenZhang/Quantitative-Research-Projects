@@ -1,0 +1,141 @@
+experiment,step,before,removed,remaining
+whole orders,eligible grid,36000,0,36000
+whole orders,ten-second grid,36000,32400,3600
+whole orders,forecast ready,3600,74,3526
+whole orders,book and scheduler through 6s,3526,36,3490
+whole orders,0 ms slot 0,3490,0,3490
+whole orders,0 ms slot 1,3490,0,3490
+whole orders,0 ms slot 2,3490,0,3490
+whole orders,0 ms slot 3,3490,0,3490
+whole orders,0 ms slot 4,3490,0,3490
+whole orders,0 ms slot 5,3490,0,3490
+whole orders,50 ms slot 0,3490,0,3490
+whole orders,50 ms slot 1,3490,0,3490
+whole orders,50 ms slot 2,3490,0,3490
+whole orders,50 ms slot 3,3490,0,3490
+whole orders,50 ms slot 4,3490,0,3490
+whole orders,50 ms slot 5,3490,0,3490
+whole orders,100 ms slot 0,3490,0,3490
+whole orders,100 ms slot 1,3490,0,3490
+whole orders,100 ms slot 2,3490,0,3490
+whole orders,100 ms slot 3,3490,0,3490
+whole orders,100 ms slot 4,3490,0,3490
+whole orders,100 ms slot 5,3490,0,3490
+whole orders,250 ms slot 0,3490,0,3490
+whole orders,250 ms slot 1,3490,0,3490
+whole orders,250 ms slot 2,3490,0,3490
+whole orders,250 ms slot 3,3490,0,3490
+whole orders,250 ms slot 4,3490,0,3490
+whole orders,250 ms slot 5,3490,0,3490
+whole orders,500 ms slot 0,3490,0,3490
+whole orders,500 ms slot 1,3490,0,3490
+whole orders,500 ms slot 2,3490,0,3490
+whole orders,500 ms slot 3,3490,0,3490
+whole orders,500 ms slot 4,3490,0,3490
+whole orders,500 ms slot 5,3490,0,3490
+whole orders,1000 ms slot 0,3490,0,3490
+whole orders,1000 ms slot 1,3490,0,3490
+whole orders,1000 ms slot 2,3490,0,3490
+whole orders,1000 ms slot 3,3490,0,3490
+whole orders,1000 ms slot 4,3490,0,3490
+whole orders,1000 ms slot 5,3490,0,3490
+prints_whole_0,eligible grid,40309,0,40309
+prints_whole_0,earlier signal in segment,40309,0,40309
+prints_whole_0,within recording,40309,7,40302
+prints_whole_0,decision eligible,40302,812,39490
+prints_whole_0,valid live path,39490,498,38992
+prints_whole_50,eligible grid,40309,0,40309
+prints_whole_50,earlier signal in segment,40309,0,40309
+prints_whole_50,within recording,40309,7,40302
+prints_whole_50,decision eligible,40302,819,39483
+prints_whole_50,valid live path,39483,498,38985
+prints_whole_100,eligible grid,40309,0,40309
+prints_whole_100,earlier signal in segment,40309,0,40309
+prints_whole_100,within recording,40309,7,40302
+prints_whole_100,decision eligible,40302,831,39471
+prints_whole_100,valid live path,39471,500,38971
+prints_whole_250,eligible grid,40309,0,40309
+prints_whole_250,earlier signal in segment,40309,0,40309
+prints_whole_250,within recording,40309,7,40302
+prints_whole_250,decision eligible,40302,826,39476
+prints_whole_250,valid live path,39476,522,38954
+prints_whole_500,eligible grid,40309,0,40309
+prints_whole_500,earlier signal in segment,40309,0,40309
+prints_whole_500,within recording,40309,7,40302
+prints_whole_500,decision eligible,40302,860,39442
+prints_whole_500,valid live path,39442,535,38907
+prints_whole_1000,eligible grid,40309,0,40309
+prints_whole_1000,earlier signal in segment,40309,0,40309
+prints_whole_1000,within recording,40309,7,40302
+prints_whole_1000,decision eligible,40302,849,39453
+prints_whole_1000,valid live path,39453,564,38889
+test orders,eligible grid,7200,0,7200
+test orders,ten-second grid,7200,6480,720
+test orders,forecast ready,720,94,626
+test orders,book and scheduler through 6s,626,8,618
+test orders,0 ms slot 0,618,0,618
+test orders,0 ms slot 1,618,0,618
+test orders,0 ms slot 2,618,0,618
+test orders,0 ms slot 3,618,0,618
+test orders,0 ms slot 4,618,0,618
+test orders,0 ms slot 5,618,0,618
+test orders,50 ms slot 0,618,0,618
+test orders,50 ms slot 1,618,0,618
+test orders,50 ms slot 2,618,0,618
+test orders,50 ms slot 3,618,0,618
+test orders,50 ms slot 4,618,0,618
+test orders,50 ms slot 5,618,0,618
+test orders,100 ms slot 0,618,0,618
+test orders,100 ms slot 1,618,0,618
+test orders,100 ms slot 2,618,0,618
+test orders,100 ms slot 3,618,0,618
+test orders,100 ms slot 4,618,0,618
+test orders,100 ms slot 5,618,0,618
+test orders,250 ms slot 0,618,0,618
+test orders,250 ms slot 1,618,0,618
+test orders,250 ms slot 2,618,0,618
+test orders,250 ms slot 3,618,0,618
+test orders,250 ms slot 4,618,0,618
+test orders,250 ms slot 5,618,0,618
+test orders,500 ms slot 0,618,0,618
+test orders,500 ms slot 1,618,0,618
+test orders,500 ms slot 2,618,0,618
+test orders,500 ms slot 3,618,0,618
+test orders,500 ms slot 4,618,0,618
+test orders,500 ms slot 5,618,0,618
+test orders,1000 ms slot 0,618,0,618
+test orders,1000 ms slot 1,618,0,618
+test orders,1000 ms slot 2,618,0,618
+test orders,1000 ms slot 3,618,0,618
+test orders,1000 ms slot 4,618,0,618
+test orders,1000 ms slot 5,618,0,618
+prints_test_0,eligible grid,6447,0,6447
+prints_test_0,earlier signal in segment,6447,0,6447
+prints_test_0,within recording,6447,7,6440
+prints_test_0,decision eligible,6440,655,5785
+prints_test_0,valid live path,5785,101,5684
+prints_test_50,eligible grid,6447,0,6447
+prints_test_50,earlier signal in segment,6447,0,6447
+prints_test_50,within recording,6447,7,6440
+prints_test_50,decision eligible,6440,656,5784
+prints_test_50,valid live path,5784,101,5683
+prints_test_100,eligible grid,6447,0,6447
+prints_test_100,earlier signal in segment,6447,0,6447
+prints_test_100,within recording,6447,7,6440
+prints_test_100,decision eligible,6440,643,5797
+prints_test_100,valid live path,5797,101,5696
+prints_test_250,eligible grid,6447,0,6447
+prints_test_250,earlier signal in segment,6447,0,6447
+prints_test_250,within recording,6447,7,6440
+prints_test_250,decision eligible,6440,657,5783
+prints_test_250,valid live path,5783,101,5682
+prints_test_500,eligible grid,6447,0,6447
+prints_test_500,earlier signal in segment,6447,0,6447
+prints_test_500,within recording,6447,7,6440
+prints_test_500,decision eligible,6440,670,5770
+prints_test_500,valid live path,5770,101,5669
+prints_test_1000,eligible grid,6447,0,6447
+prints_test_1000,earlier signal in segment,6447,0,6447
+prints_test_1000,within recording,6447,7,6440
+prints_test_1000,decision eligible,6440,742,5698
+prints_test_1000,valid live path,5698,104,5594

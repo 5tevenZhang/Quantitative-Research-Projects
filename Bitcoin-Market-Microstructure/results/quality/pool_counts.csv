@@ -1,0 +1,41 @@
+experiment,step,before,removed,remaining
+Pt_5,eligible grid,36000,0,36000
+Pt_5,full lookback and return,36000,10,35990
+Pt_5,no clock step or stall,35990,597,35393
+Pt_5,Kt valid BBO,35393,282,35111
+Pt_5,Kt trade history,35111,19,35092
+Pt_5,Kt connection,35092,0,35092
+Pt_5,Pt valid BBO,35092,1,35091
+Pt_5,Pt trade history,35091,353,34738
+Pt_5,Pt connection,34738,0,34738
+Pt_5,all spot ticker endpoints,34738,648,34090
+Pt_30,eligible grid,36000,0,36000
+Pt_30,full lookback and return,36000,35,35965
+Pt_30,no clock step or stall,35965,1935,34030
+Pt_30,Kt valid BBO,34030,278,33752
+Pt_30,Kt trade history,33752,19,33733
+Pt_30,Kt connection,33733,0,33733
+Pt_30,Pt valid BBO,33733,1,33732
+Pt_30,Pt trade history,33732,353,33379
+Pt_30,Pt connection,33379,0,33379
+Pt_30,all spot ticker endpoints,33379,3346,30033
+Lt_5,eligible grid,36000,0,36000
+Lt_5,full lookback and return,36000,10,35990
+Lt_5,no clock step or stall,35990,597,35393
+Lt_5,Kt valid BBO,35393,282,35111
+Lt_5,Kt trade history,35111,19,35092
+Lt_5,Kt connection,35092,0,35092
+Lt_5,Lt valid BBO,35092,1,35091
+Lt_5,Lt trade history,35091,362,34729
+Lt_5,Lt connection,34729,0,34729
+Lt_5,all spot ticker endpoints,34729,648,34081
+Lt_30,eligible grid,36000,0,36000
+Lt_30,full lookback and return,36000,35,35965
+Lt_30,no clock step or stall,35965,1935,34030
+Lt_30,Kt valid BBO,34030,278,33752
+Lt_30,Kt trade history,33752,19,33733
+Lt_30,Kt connection,33733,0,33733
+Lt_30,Lt valid BBO,33733,0,33733
+Lt_30,Lt trade history,33733,362,33371
+Lt_30,Lt connection,33371,0,33371
+Lt_30,all spot ticker endpoints,33371,3346,30025

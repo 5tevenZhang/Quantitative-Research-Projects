@@ -1,0 +1,445 @@
+experiment,step,before,removed,remaining
+P_5000_False_K,eligible grid,36000,0,36000
+P_5000_False_K,history 11 seconds and data end,36000,16,35984
+P_5000_False_K,clock and scheduler mask,35984,924,35060
+P_5000_False_K,K session and snapshot,35060,2,35058
+P_5000_False_K,K current live state,35058,20,35038
+P_5000_False_K,K source last 1.5s continuously fresh,35038,1966,33072
+P_5000_False_K,K features over 10s within 5s freshness,33072,0,33072
+P_5000_False_K,P session and snapshot,33072,0,33072
+P_5000_False_K,P current live state,33072,0,33072
+P_5000_False_K,P source last 1.5s continuously fresh,33072,39,33033
+P_5000_False_K,P features over 10s within 5s freshness,33033,0,33033
+P_5000_False_K,C session and snapshot,33033,45,32988
+P_5000_False_K,C current live state,32988,0,32988
+P_5000_False_K,C source last 1.5s continuously fresh,32988,64,32924
+P_5000_False_K,C features over 10s within 5s freshness,32924,0,32924
+P_5000_False_K,target continuous session,32924,0,32924
+P_5000_False_K,target endpoints,32924,9,32915
+P_5000_False_K,all doses matched,32915,0,32915
+P_5000_True_K,eligible grid,36000,0,36000
+P_5000_True_K,history 11 seconds and data end,36000,16,35984
+P_5000_True_K,clock and scheduler mask,35984,924,35060
+P_5000_True_K,K session and snapshot,35060,2,35058
+P_5000_True_K,K current live state,35058,20,35038
+P_5000_True_K,K source last 1.5s continuously fresh,35038,1966,33072
+P_5000_True_K,K features over 10s within 5s freshness,33072,0,33072
+P_5000_True_K,P session and snapshot,33072,0,33072
+P_5000_True_K,P current live state,33072,0,33072
+P_5000_True_K,P source last 1.5s continuously fresh,33072,39,33033
+P_5000_True_K,P features over 10s within 5s freshness,33033,0,33033
+P_5000_True_K,C session and snapshot,33033,45,32988
+P_5000_True_K,C current live state,32988,0,32988
+P_5000_True_K,C source last 1.5s continuously fresh,32988,64,32924
+P_5000_True_K,C features over 10s within 5s freshness,32924,0,32924
+P_5000_True_K,target continuous session,32924,0,32924
+P_5000_True_K,target endpoints,32924,9,32915
+P_5000_True_K,target no interior stale interval,32915,141,32774
+P_5000_True_K,all doses matched,32774,0,32774
+P_30000_False_K,eligible grid,36000,0,36000
+P_30000_False_K,history 11 seconds and data end,36000,41,35959
+P_30000_False_K,clock and scheduler mask,35959,2248,33711
+P_30000_False_K,K session and snapshot,33711,2,33709
+P_30000_False_K,K current live state,33709,20,33689
+P_30000_False_K,K source last 1.5s continuously fresh,33689,1902,31787
+P_30000_False_K,K features over 10s within 5s freshness,31787,0,31787
+P_30000_False_K,P session and snapshot,31787,0,31787
+P_30000_False_K,P current live state,31787,0,31787
+P_30000_False_K,P source last 1.5s continuously fresh,31787,39,31748
+P_30000_False_K,P features over 10s within 5s freshness,31748,0,31748
+P_30000_False_K,C session and snapshot,31748,45,31703
+P_30000_False_K,C current live state,31703,0,31703
+P_30000_False_K,C source last 1.5s continuously fresh,31703,61,31642
+P_30000_False_K,C features over 10s within 5s freshness,31642,0,31642
+P_30000_False_K,target continuous session,31642,0,31642
+P_30000_False_K,target endpoints,31642,22,31620
+P_30000_False_K,all doses matched,31620,0,31620
+P_30000_True_K,eligible grid,36000,0,36000
+P_30000_True_K,history 11 seconds and data end,36000,41,35959
+P_30000_True_K,clock and scheduler mask,35959,2248,33711
+P_30000_True_K,K session and snapshot,33711,2,33709
+P_30000_True_K,K current live state,33709,20,33689
+P_30000_True_K,K source last 1.5s continuously fresh,33689,1902,31787
+P_30000_True_K,K features over 10s within 5s freshness,31787,0,31787
+P_30000_True_K,P session and snapshot,31787,0,31787
+P_30000_True_K,P current live state,31787,0,31787
+P_30000_True_K,P source last 1.5s continuously fresh,31787,39,31748
+P_30000_True_K,P features over 10s within 5s freshness,31748,0,31748
+P_30000_True_K,C session and snapshot,31748,45,31703
+P_30000_True_K,C current live state,31703,0,31703
+P_30000_True_K,C source last 1.5s continuously fresh,31703,61,31642
+P_30000_True_K,C features over 10s within 5s freshness,31642,0,31642
+P_30000_True_K,target continuous session,31642,0,31642
+P_30000_True_K,target endpoints,31642,22,31620
+P_30000_True_K,target no interior stale interval,31620,787,30833
+P_30000_True_K,all doses matched,30833,0,30833
+C_5000_False_K,eligible grid,36000,0,36000
+C_5000_False_K,history 11 seconds and data end,36000,16,35984
+C_5000_False_K,clock and scheduler mask,35984,924,35060
+C_5000_False_K,K session and snapshot,35060,2,35058
+C_5000_False_K,K current live state,35058,20,35038
+C_5000_False_K,K source last 1.5s continuously fresh,35038,1966,33072
+C_5000_False_K,K features over 10s within 5s freshness,33072,0,33072
+C_5000_False_K,P session and snapshot,33072,0,33072
+C_5000_False_K,P current live state,33072,0,33072
+C_5000_False_K,P source last 1.5s continuously fresh,33072,39,33033
+C_5000_False_K,P features over 10s within 5s freshness,33033,0,33033
+C_5000_False_K,C session and snapshot,33033,45,32988
+C_5000_False_K,C current live state,32988,0,32988
+C_5000_False_K,C source last 1.5s continuously fresh,32988,64,32924
+C_5000_False_K,C features over 10s within 5s freshness,32924,0,32924
+C_5000_False_K,target continuous session,32924,11,32913
+C_5000_False_K,target endpoints,32913,13,32900
+C_5000_False_K,all doses matched,32900,0,32900
+C_5000_True_K,eligible grid,36000,0,36000
+C_5000_True_K,history 11 seconds and data end,36000,16,35984
+C_5000_True_K,clock and scheduler mask,35984,924,35060
+C_5000_True_K,K session and snapshot,35060,2,35058
+C_5000_True_K,K current live state,35058,20,35038
+C_5000_True_K,K source last 1.5s continuously fresh,35038,1966,33072
+C_5000_True_K,K features over 10s within 5s freshness,33072,0,33072
+C_5000_True_K,P session and snapshot,33072,0,33072
+C_5000_True_K,P current live state,33072,0,33072
+C_5000_True_K,P source last 1.5s continuously fresh,33072,39,33033
+C_5000_True_K,P features over 10s within 5s freshness,33033,0,33033
+C_5000_True_K,C session and snapshot,33033,45,32988
+C_5000_True_K,C current live state,32988,0,32988
+C_5000_True_K,C source last 1.5s continuously fresh,32988,64,32924
+C_5000_True_K,C features over 10s within 5s freshness,32924,0,32924
+C_5000_True_K,target continuous session,32924,11,32913
+C_5000_True_K,target endpoints,32913,13,32900
+C_5000_True_K,target no interior stale interval,32900,184,32716
+C_5000_True_K,all doses matched,32716,0,32716
+C_30000_False_K,eligible grid,36000,0,36000
+C_30000_False_K,history 11 seconds and data end,36000,41,35959
+C_30000_False_K,clock and scheduler mask,35959,2248,33711
+C_30000_False_K,K session and snapshot,33711,2,33709
+C_30000_False_K,K current live state,33709,20,33689
+C_30000_False_K,K source last 1.5s continuously fresh,33689,1902,31787
+C_30000_False_K,K features over 10s within 5s freshness,31787,0,31787
+C_30000_False_K,P session and snapshot,31787,0,31787
+C_30000_False_K,P current live state,31787,0,31787
+C_30000_False_K,P source last 1.5s continuously fresh,31787,39,31748
+C_30000_False_K,P features over 10s within 5s freshness,31748,0,31748
+C_30000_False_K,C session and snapshot,31748,45,31703
+C_30000_False_K,C current live state,31703,0,31703
+C_30000_False_K,C source last 1.5s continuously fresh,31703,61,31642
+C_30000_False_K,C features over 10s within 5s freshness,31642,0,31642
+C_30000_False_K,target continuous session,31642,81,31561
+C_30000_False_K,target endpoints,31561,25,31536
+C_30000_False_K,all doses matched,31536,0,31536
+C_30000_True_K,eligible grid,36000,0,36000
+C_30000_True_K,history 11 seconds and data end,36000,41,35959
+C_30000_True_K,clock and scheduler mask,35959,2248,33711
+C_30000_True_K,K session and snapshot,33711,2,33709
+C_30000_True_K,K current live state,33709,20,33689
+C_30000_True_K,K source last 1.5s continuously fresh,33689,1902,31787
+C_30000_True_K,K features over 10s within 5s freshness,31787,0,31787
+C_30000_True_K,P session and snapshot,31787,0,31787
+C_30000_True_K,P current live state,31787,0,31787
+C_30000_True_K,P source last 1.5s continuously fresh,31787,39,31748
+C_30000_True_K,P features over 10s within 5s freshness,31748,0,31748
+C_30000_True_K,C session and snapshot,31748,45,31703
+C_30000_True_K,C current live state,31703,0,31703
+C_30000_True_K,C source last 1.5s continuously fresh,31703,61,31642
+C_30000_True_K,C features over 10s within 5s freshness,31642,0,31642
+C_30000_True_K,target continuous session,31642,81,31561
+C_30000_True_K,target endpoints,31561,25,31536
+C_30000_True_K,target no interior stale interval,31536,887,30649
+C_30000_True_K,all doses matched,30649,0,30649
+K_5000_False_P,eligible grid,36000,0,36000
+K_5000_False_P,history 11 seconds and data end,36000,16,35984
+K_5000_False_P,clock and scheduler mask,35984,924,35060
+K_5000_False_P,K session and snapshot,35060,2,35058
+K_5000_False_P,K current live state,35058,20,35038
+K_5000_False_P,K source last 1.5s continuously fresh,35038,1966,33072
+K_5000_False_P,K features over 10s within 5s freshness,33072,0,33072
+K_5000_False_P,P session and snapshot,33072,0,33072
+K_5000_False_P,P current live state,33072,0,33072
+K_5000_False_P,P source last 1.5s continuously fresh,33072,39,33033
+K_5000_False_P,P features over 10s within 5s freshness,33033,0,33033
+K_5000_False_P,C session and snapshot,33033,45,32988
+K_5000_False_P,C current live state,32988,0,32988
+K_5000_False_P,C source last 1.5s continuously fresh,32988,64,32924
+K_5000_False_P,C features over 10s within 5s freshness,32924,0,32924
+K_5000_False_P,target continuous session,32924,0,32924
+K_5000_False_P,target endpoints,32924,289,32635
+K_5000_False_P,all doses matched,32635,0,32635
+K_5000_True_P,eligible grid,36000,0,36000
+K_5000_True_P,history 11 seconds and data end,36000,16,35984
+K_5000_True_P,clock and scheduler mask,35984,924,35060
+K_5000_True_P,K session and snapshot,35060,2,35058
+K_5000_True_P,K current live state,35058,20,35038
+K_5000_True_P,K source last 1.5s continuously fresh,35038,1966,33072
+K_5000_True_P,K features over 10s within 5s freshness,33072,0,33072
+K_5000_True_P,P session and snapshot,33072,0,33072
+K_5000_True_P,P current live state,33072,0,33072
+K_5000_True_P,P source last 1.5s continuously fresh,33072,39,33033
+K_5000_True_P,P features over 10s within 5s freshness,33033,0,33033
+K_5000_True_P,C session and snapshot,33033,45,32988
+K_5000_True_P,C current live state,32988,0,32988
+K_5000_True_P,C source last 1.5s continuously fresh,32988,64,32924
+K_5000_True_P,C features over 10s within 5s freshness,32924,0,32924
+K_5000_True_P,target continuous session,32924,0,32924
+K_5000_True_P,target endpoints,32924,289,32635
+K_5000_True_P,target no interior stale interval,32635,4166,28469
+K_5000_True_P,all doses matched,28469,0,28469
+K_30000_False_P,eligible grid,36000,0,36000
+K_30000_False_P,history 11 seconds and data end,36000,41,35959
+K_30000_False_P,clock and scheduler mask,35959,2248,33711
+K_30000_False_P,K session and snapshot,33711,2,33709
+K_30000_False_P,K current live state,33709,20,33689
+K_30000_False_P,K source last 1.5s continuously fresh,33689,1902,31787
+K_30000_False_P,K features over 10s within 5s freshness,31787,0,31787
+K_30000_False_P,P session and snapshot,31787,0,31787
+K_30000_False_P,P current live state,31787,0,31787
+K_30000_False_P,P source last 1.5s continuously fresh,31787,39,31748
+K_30000_False_P,P features over 10s within 5s freshness,31748,0,31748
+K_30000_False_P,C session and snapshot,31748,45,31703
+K_30000_False_P,C current live state,31703,0,31703
+K_30000_False_P,C source last 1.5s continuously fresh,31703,61,31642
+K_30000_False_P,C features over 10s within 5s freshness,31642,0,31642
+K_30000_False_P,target continuous session,31642,0,31642
+K_30000_False_P,target endpoints,31642,309,31333
+K_30000_False_P,all doses matched,31333,0,31333
+K_30000_True_P,eligible grid,36000,0,36000
+K_30000_True_P,history 11 seconds and data end,36000,41,35959
+K_30000_True_P,clock and scheduler mask,35959,2248,33711
+K_30000_True_P,K session and snapshot,33711,2,33709
+K_30000_True_P,K current live state,33709,20,33689
+K_30000_True_P,K source last 1.5s continuously fresh,33689,1902,31787
+K_30000_True_P,K features over 10s within 5s freshness,31787,0,31787
+K_30000_True_P,P session and snapshot,31787,0,31787
+K_30000_True_P,P current live state,31787,0,31787
+K_30000_True_P,P source last 1.5s continuously fresh,31787,39,31748
+K_30000_True_P,P features over 10s within 5s freshness,31748,0,31748
+K_30000_True_P,C session and snapshot,31748,45,31703
+K_30000_True_P,C current live state,31703,0,31703
+K_30000_True_P,C source last 1.5s continuously fresh,31703,61,31642
+K_30000_True_P,C features over 10s within 5s freshness,31642,0,31642
+K_30000_True_P,target continuous session,31642,0,31642
+K_30000_True_P,target endpoints,31642,309,31333
+K_30000_True_P,target no interior stale interval,31333,15862,15471
+K_30000_True_P,all doses matched,15471,0,15471
+C_5000_False_P,eligible grid,36000,0,36000
+C_5000_False_P,history 11 seconds and data end,36000,16,35984
+C_5000_False_P,clock and scheduler mask,35984,924,35060
+C_5000_False_P,K session and snapshot,35060,2,35058
+C_5000_False_P,K current live state,35058,20,35038
+C_5000_False_P,K source last 1.5s continuously fresh,35038,1966,33072
+C_5000_False_P,K features over 10s within 5s freshness,33072,0,33072
+C_5000_False_P,P session and snapshot,33072,0,33072
+C_5000_False_P,P current live state,33072,0,33072
+C_5000_False_P,P source last 1.5s continuously fresh,33072,39,33033
+C_5000_False_P,P features over 10s within 5s freshness,33033,0,33033
+C_5000_False_P,C session and snapshot,33033,45,32988
+C_5000_False_P,C current live state,32988,0,32988
+C_5000_False_P,C source last 1.5s continuously fresh,32988,64,32924
+C_5000_False_P,C features over 10s within 5s freshness,32924,0,32924
+C_5000_False_P,target continuous session,32924,11,32913
+C_5000_False_P,target endpoints,32913,13,32900
+C_5000_False_P,all doses matched,32900,0,32900
+C_5000_True_P,eligible grid,36000,0,36000
+C_5000_True_P,history 11 seconds and data end,36000,16,35984
+C_5000_True_P,clock and scheduler mask,35984,924,35060
+C_5000_True_P,K session and snapshot,35060,2,35058
+C_5000_True_P,K current live state,35058,20,35038
+C_5000_True_P,K source last 1.5s continuously fresh,35038,1966,33072
+C_5000_True_P,K features over 10s within 5s freshness,33072,0,33072
+C_5000_True_P,P session and snapshot,33072,0,33072
+C_5000_True_P,P current live state,33072,0,33072
+C_5000_True_P,P source last 1.5s continuously fresh,33072,39,33033
+C_5000_True_P,P features over 10s within 5s freshness,33033,0,33033
+C_5000_True_P,C session and snapshot,33033,45,32988
+C_5000_True_P,C current live state,32988,0,32988
+C_5000_True_P,C source last 1.5s continuously fresh,32988,64,32924
+C_5000_True_P,C features over 10s within 5s freshness,32924,0,32924
+C_5000_True_P,target continuous session,32924,11,32913
+C_5000_True_P,target endpoints,32913,13,32900
+C_5000_True_P,target no interior stale interval,32900,184,32716
+C_5000_True_P,all doses matched,32716,0,32716
+C_30000_False_P,eligible grid,36000,0,36000
+C_30000_False_P,history 11 seconds and data end,36000,41,35959
+C_30000_False_P,clock and scheduler mask,35959,2248,33711
+C_30000_False_P,K session and snapshot,33711,2,33709
+C_30000_False_P,K current live state,33709,20,33689
+C_30000_False_P,K source last 1.5s continuously fresh,33689,1902,31787
+C_30000_False_P,K features over 10s within 5s freshness,31787,0,31787
+C_30000_False_P,P session and snapshot,31787,0,31787
+C_30000_False_P,P current live state,31787,0,31787
+C_30000_False_P,P source last 1.5s continuously fresh,31787,39,31748
+C_30000_False_P,P features over 10s within 5s freshness,31748,0,31748
+C_30000_False_P,C session and snapshot,31748,45,31703
+C_30000_False_P,C current live state,31703,0,31703
+C_30000_False_P,C source last 1.5s continuously fresh,31703,61,31642
+C_30000_False_P,C features over 10s within 5s freshness,31642,0,31642
+C_30000_False_P,target continuous session,31642,81,31561
+C_30000_False_P,target endpoints,31561,25,31536
+C_30000_False_P,all doses matched,31536,0,31536
+C_30000_True_P,eligible grid,36000,0,36000
+C_30000_True_P,history 11 seconds and data end,36000,41,35959
+C_30000_True_P,clock and scheduler mask,35959,2248,33711
+C_30000_True_P,K session and snapshot,33711,2,33709
+C_30000_True_P,K current live state,33709,20,33689
+C_30000_True_P,K source last 1.5s continuously fresh,33689,1902,31787
+C_30000_True_P,K features over 10s within 5s freshness,31787,0,31787
+C_30000_True_P,P session and snapshot,31787,0,31787
+C_30000_True_P,P current live state,31787,0,31787
+C_30000_True_P,P source last 1.5s continuously fresh,31787,39,31748
+C_30000_True_P,P features over 10s within 5s freshness,31748,0,31748
+C_30000_True_P,C session and snapshot,31748,45,31703
+C_30000_True_P,C current live state,31703,0,31703
+C_30000_True_P,C source last 1.5s continuously fresh,31703,61,31642
+C_30000_True_P,C features over 10s within 5s freshness,31642,0,31642
+C_30000_True_P,target continuous session,31642,81,31561
+C_30000_True_P,target endpoints,31561,25,31536
+C_30000_True_P,target no interior stale interval,31536,887,30649
+C_30000_True_P,all doses matched,30649,0,30649
+K_5000_False_C,eligible grid,36000,0,36000
+K_5000_False_C,history 11 seconds and data end,36000,16,35984
+K_5000_False_C,clock and scheduler mask,35984,924,35060
+K_5000_False_C,K session and snapshot,35060,2,35058
+K_5000_False_C,K current live state,35058,20,35038
+K_5000_False_C,K source last 1.5s continuously fresh,35038,1966,33072
+K_5000_False_C,K features over 10s within 5s freshness,33072,0,33072
+K_5000_False_C,P session and snapshot,33072,0,33072
+K_5000_False_C,P current live state,33072,0,33072
+K_5000_False_C,P source last 1.5s continuously fresh,33072,39,33033
+K_5000_False_C,P features over 10s within 5s freshness,33033,0,33033
+K_5000_False_C,C session and snapshot,33033,45,32988
+K_5000_False_C,C current live state,32988,0,32988
+K_5000_False_C,C source last 1.5s continuously fresh,32988,64,32924
+K_5000_False_C,C features over 10s within 5s freshness,32924,0,32924
+K_5000_False_C,target continuous session,32924,0,32924
+K_5000_False_C,target endpoints,32924,289,32635
+K_5000_False_C,all doses matched,32635,0,32635
+K_5000_True_C,eligible grid,36000,0,36000
+K_5000_True_C,history 11 seconds and data end,36000,16,35984
+K_5000_True_C,clock and scheduler mask,35984,924,35060
+K_5000_True_C,K session and snapshot,35060,2,35058
+K_5000_True_C,K current live state,35058,20,35038
+K_5000_True_C,K source last 1.5s continuously fresh,35038,1966,33072
+K_5000_True_C,K features over 10s within 5s freshness,33072,0,33072
+K_5000_True_C,P session and snapshot,33072,0,33072
+K_5000_True_C,P current live state,33072,0,33072
+K_5000_True_C,P source last 1.5s continuously fresh,33072,39,33033
+K_5000_True_C,P features over 10s within 5s freshness,33033,0,33033
+K_5000_True_C,C session and snapshot,33033,45,32988
+K_5000_True_C,C current live state,32988,0,32988
+K_5000_True_C,C source last 1.5s continuously fresh,32988,64,32924
+K_5000_True_C,C features over 10s within 5s freshness,32924,0,32924
+K_5000_True_C,target continuous session,32924,0,32924
+K_5000_True_C,target endpoints,32924,289,32635
+K_5000_True_C,target no interior stale interval,32635,4166,28469
+K_5000_True_C,all doses matched,28469,0,28469
+K_30000_False_C,eligible grid,36000,0,36000
+K_30000_False_C,history 11 seconds and data end,36000,41,35959
+K_30000_False_C,clock and scheduler mask,35959,2248,33711
+K_30000_False_C,K session and snapshot,33711,2,33709
+K_30000_False_C,K current live state,33709,20,33689
+K_30000_False_C,K source last 1.5s continuously fresh,33689,1902,31787
+K_30000_False_C,K features over 10s within 5s freshness,31787,0,31787
+K_30000_False_C,P session and snapshot,31787,0,31787
+K_30000_False_C,P current live state,31787,0,31787
+K_30000_False_C,P source last 1.5s continuously fresh,31787,39,31748
+K_30000_False_C,P features over 10s within 5s freshness,31748,0,31748
+K_30000_False_C,C session and snapshot,31748,45,31703
+K_30000_False_C,C current live state,31703,0,31703
+K_30000_False_C,C source last 1.5s continuously fresh,31703,61,31642
+K_30000_False_C,C features over 10s within 5s freshness,31642,0,31642
+K_30000_False_C,target continuous session,31642,0,31642
+K_30000_False_C,target endpoints,31642,309,31333
+K_30000_False_C,all doses matched,31333,0,31333
+K_30000_True_C,eligible grid,36000,0,36000
+K_30000_True_C,history 11 seconds and data end,36000,41,35959
+K_30000_True_C,clock and scheduler mask,35959,2248,33711
+K_30000_True_C,K session and snapshot,33711,2,33709
+K_30000_True_C,K current live state,33709,20,33689
+K_30000_True_C,K source last 1.5s continuously fresh,33689,1902,31787
+K_30000_True_C,K features over 10s within 5s freshness,31787,0,31787
+K_30000_True_C,P session and snapshot,31787,0,31787
+K_30000_True_C,P current live state,31787,0,31787
+K_30000_True_C,P source last 1.5s continuously fresh,31787,39,31748
+K_30000_True_C,P features over 10s within 5s freshness,31748,0,31748
+K_30000_True_C,C session and snapshot,31748,45,31703
+K_30000_True_C,C current live state,31703,0,31703
+K_30000_True_C,C source last 1.5s continuously fresh,31703,61,31642
+K_30000_True_C,C features over 10s within 5s freshness,31642,0,31642
+K_30000_True_C,target continuous session,31642,0,31642
+K_30000_True_C,target endpoints,31642,309,31333
+K_30000_True_C,target no interior stale interval,31333,15862,15471
+K_30000_True_C,all doses matched,15471,0,15471
+P_5000_False_C,eligible grid,36000,0,36000
+P_5000_False_C,history 11 seconds and data end,36000,16,35984
+P_5000_False_C,clock and scheduler mask,35984,924,35060
+P_5000_False_C,K session and snapshot,35060,2,35058
+P_5000_False_C,K current live state,35058,20,35038
+P_5000_False_C,K source last 1.5s continuously fresh,35038,1966,33072
+P_5000_False_C,K features over 10s within 5s freshness,33072,0,33072
+P_5000_False_C,P session and snapshot,33072,0,33072
+P_5000_False_C,P current live state,33072,0,33072
+P_5000_False_C,P source last 1.5s continuously fresh,33072,39,33033
+P_5000_False_C,P features over 10s within 5s freshness,33033,0,33033
+P_5000_False_C,C session and snapshot,33033,45,32988
+P_5000_False_C,C current live state,32988,0,32988
+P_5000_False_C,C source last 1.5s continuously fresh,32988,64,32924
+P_5000_False_C,C features over 10s within 5s freshness,32924,0,32924
+P_5000_False_C,target continuous session,32924,0,32924
+P_5000_False_C,target endpoints,32924,9,32915
+P_5000_False_C,all doses matched,32915,0,32915
+P_5000_True_C,eligible grid,36000,0,36000
+P_5000_True_C,history 11 seconds and data end,36000,16,35984
+P_5000_True_C,clock and scheduler mask,35984,924,35060
+P_5000_True_C,K session and snapshot,35060,2,35058
+P_5000_True_C,K current live state,35058,20,35038
+P_5000_True_C,K source last 1.5s continuously fresh,35038,1966,33072
+P_5000_True_C,K features over 10s within 5s freshness,33072,0,33072
+P_5000_True_C,P session and snapshot,33072,0,33072
+P_5000_True_C,P current live state,33072,0,33072
+P_5000_True_C,P source last 1.5s continuously fresh,33072,39,33033
+P_5000_True_C,P features over 10s within 5s freshness,33033,0,33033
+P_5000_True_C,C session and snapshot,33033,45,32988
+P_5000_True_C,C current live state,32988,0,32988
+P_5000_True_C,C source last 1.5s continuously fresh,32988,64,32924
+P_5000_True_C,C features over 10s within 5s freshness,32924,0,32924
+P_5000_True_C,target continuous session,32924,0,32924
+P_5000_True_C,target endpoints,32924,9,32915
+P_5000_True_C,target no interior stale interval,32915,141,32774
+P_5000_True_C,all doses matched,32774,0,32774
+P_30000_False_C,eligible grid,36000,0,36000
+P_30000_False_C,history 11 seconds and data end,36000,41,35959
+P_30000_False_C,clock and scheduler mask,35959,2248,33711
+P_30000_False_C,K session and snapshot,33711,2,33709
+P_30000_False_C,K current live state,33709,20,33689
+P_30000_False_C,K source last 1.5s continuously fresh,33689,1902,31787
+P_30000_False_C,K features over 10s within 5s freshness,31787,0,31787
+P_30000_False_C,P session and snapshot,31787,0,31787
+P_30000_False_C,P current live state,31787,0,31787
+P_30000_False_C,P source last 1.5s continuously fresh,31787,39,31748
+P_30000_False_C,P features over 10s within 5s freshness,31748,0,31748
+P_30000_False_C,C session and snapshot,31748,45,31703
+P_30000_False_C,C current live state,31703,0,31703
+P_30000_False_C,C source last 1.5s continuously fresh,31703,61,31642
+P_30000_False_C,C features over 10s within 5s freshness,31642,0,31642
+P_30000_False_C,target continuous session,31642,0,31642
+P_30000_False_C,target endpoints,31642,22,31620
+P_30000_False_C,all doses matched,31620,0,31620
+P_30000_True_C,eligible grid,36000,0,36000
+P_30000_True_C,history 11 seconds and data end,36000,41,35959
+P_30000_True_C,clock and scheduler mask,35959,2248,33711
+P_30000_True_C,K session and snapshot,33711,2,33709
+P_30000_True_C,K current live state,33709,20,33689
+P_30000_True_C,K source last 1.5s continuously fresh,33689,1902,31787
+P_30000_True_C,K features over 10s within 5s freshness,31787,0,31787
+P_30000_True_C,P session and snapshot,31787,0,31787
+P_30000_True_C,P current live state,31787,0,31787
+P_30000_True_C,P source last 1.5s continuously fresh,31787,39,31748
+P_30000_True_C,P features over 10s within 5s freshness,31748,0,31748
+P_30000_True_C,C session and snapshot,31748,45,31703
+P_30000_True_C,C current live state,31703,0,31703
+P_30000_True_C,C source last 1.5s continuously fresh,31703,61,31642
+P_30000_True_C,C features over 10s within 5s freshness,31642,0,31642
+P_30000_True_C,target continuous session,31642,0,31642
+P_30000_True_C,target endpoints,31642,22,31620
+P_30000_True_C,target no interior stale interval,31620,787,30833
+P_30000_True_C,all doses matched,30833,0,30833

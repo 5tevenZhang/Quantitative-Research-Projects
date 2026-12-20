@@ -1,0 +1,53 @@
+experiment,step,before,removed,remaining
+frozen,eligible grid,35275,0,35275
+frozen,seven seconds remain,35275,5,35270
+frozen,clock and scheduler,35270,385,34885
+frozen,venue book continuity,34885,0,34885
+frozen,0 ms live endpoints,34885,5,34880
+frozen,10 ms live endpoints,34880,0,34880
+frozen,25 ms live endpoints,34880,0,34880
+frozen,50 ms live endpoints,34880,0,34880
+frozen,100 ms live endpoints,34880,0,34880
+frozen,250 ms live endpoints,34880,1,34879
+frozen,500 ms live endpoints,34879,0,34879
+frozen,1000 ms live endpoints,34879,0,34879
+frozen,2000 ms live endpoints,34879,1,34878
+K,eligible grid,6346,0,6346
+K,seven seconds remain,6346,7,6339
+K,clock and scheduler,6339,98,6241
+K,venue book continuity,6241,0,6241
+K,0 ms live endpoints,6241,0,6241
+K,10 ms live endpoints,6241,0,6241
+K,25 ms live endpoints,6241,0,6241
+K,50 ms live endpoints,6241,0,6241
+K,100 ms live endpoints,6241,0,6241
+K,250 ms live endpoints,6241,0,6241
+K,500 ms live endpoints,6241,0,6241
+K,1000 ms live endpoints,6241,0,6241
+K,2000 ms live endpoints,6241,0,6241
+P,eligible grid,6346,0,6346
+P,seven seconds remain,6346,7,6339
+P,clock and scheduler,6339,98,6241
+P,venue book continuity,6241,0,6241
+P,0 ms live endpoints,6241,0,6241
+P,10 ms live endpoints,6241,0,6241
+P,25 ms live endpoints,6241,0,6241
+P,50 ms live endpoints,6241,0,6241
+P,100 ms live endpoints,6241,0,6241
+P,250 ms live endpoints,6241,0,6241
+P,500 ms live endpoints,6241,0,6241
+P,1000 ms live endpoints,6241,0,6241
+P,2000 ms live endpoints,6241,0,6241
+C,eligible grid,6346,0,6346
+C,seven seconds remain,6346,7,6339
+C,clock and scheduler,6339,98,6241
+C,venue book continuity,6241,1,6240
+C,0 ms live endpoints,6240,0,6240
+C,10 ms live endpoints,6240,0,6240
+C,25 ms live endpoints,6240,0,6240
+C,50 ms live endpoints,6240,0,6240
+C,100 ms live endpoints,6240,0,6240
+C,250 ms live endpoints,6240,0,6240
+C,500 ms live endpoints,6240,0,6240
+C,1000 ms live endpoints,6240,0,6240
+C,2000 ms live endpoints,6240,0,6240

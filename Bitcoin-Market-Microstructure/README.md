@@ -1,123 +1,116 @@
-# Bitcoin Market Microstructure and Short-Horizon Return Forecasting
+# Bitcoin Market Microstructure and Quantitative Trading Research
 
-**Steven Zhang** · Kraken BTC/USD spot and PF_XBTUSD perpetual futures
+**Cross-Exchange Price Discovery, Short-Horizon Return Forecasting and Execution Optimization**
 
-If one quote feed is 250 milliseconds behind, which feed would you refresh first to forecast the next five seconds of spot returns?
+Steven Zhang · Ongoing Independent Research
 
-In this sample, **refreshing spot quotes gave the larger improvement**. Spot quotes also updated more often. Giving equal weight to spot-only and perpetual-only updates reduced the estimated advantage by 43%. When both feeds updated, the confidence interval included zero. The evidence leaves open which market leads price discovery.
+How much can a Bitcoin trader learn from another exchange before the information becomes stale? I built a receipt-time replay system to study approximately **84 hours across two recording periods**. A 74-hour Kraken panel supports out-of-period forecast tests. Ten hours of simultaneous Kraken and Coinbase order books let me measure what another market adds after controlling for the information already available on Kraken.
 
-[Quote refresh study](research/quote_refresh.ipynb) · [Holdout evaluation](research/holdout.ipynb) · [Execution and adverse selection](execution_research/) · [Research report (PDF)](execution_research/BTC_Execution_Research.pdf) · [Live collector](collector/) · [Forecast figures](figures/)
+[Read the research report](reports/Bitcoin_Market_Microstructure.pdf) · [Run the notebooks](notebooks/) · [Explore the implementation](src/) · [Inspect the results](results/) · [Market data collector](collector/)
 
-![Forecast accuracy as the simulated delay increases for each feed at five and thirty seconds](figures/delay_curves.png)
+## Key findings
 
-*The curves show what happens when both quote feeds age and only one gets refreshed. At five seconds, the gap widens as the delay grows.*
+| Question | Evidence | Interpretation |
+|---|---|---|
+| Does a short-horizon model generalize? | A frozen tree produced **2.68% R²** and **0.182 Pearson IC** over 93,023 eligible five-second ticker forecasts. The 95% block interval for R² is 2.14%–3.25%. | The pooled estimate uses complete out-of-sample pairs across three windows. At 30 seconds, Ridge R² was 0.33% with an interval spanning zero. |
+| Does Coinbase add information? | In the two-hour depth test, five-second Ridge MSE fell **2.62%** for Kraken spot (n = 6,186) and **3.83%** for the perpetual (n = 6,271) after both Kraken markets were included. | Both gains were positive in eight of eight blocks. Holm-adjusted p = 0.09375 across 12 tests. The finding remains exploratory. |
+| Can forecasts improve execution? | On 6,980 required 0.001 BTC orders, model timing saved **0.102 bp** against TWAP [0.075, 0.128] at 100 ms and 5 bp per side in displayed-book replay. | Results depend on the liquidity convention. The same fee exceeded the directional break-even level of 0.289 bp per side for 119 strong-signal trades. |
 
-## Data collection and feature extraction
+![Conditional reduction in forecast error for each of six directed relationships at five and thirty seconds](figures/01_information.png)
 
-I collected 14,955,662 messages from four Kraken WebSocket streams over 74 hours in December 2026. The original forecasting study used the first 14,295,999 messages. The execution study also covers the remaining 659,663 messages. Separate connections recorded best quotes and individual trades for spot and perpetual markets. The [collector](collector/) saved timestamped messages in partitioned Parquet files.
+*Add each source to a model that already sees both other markets. Positive values indicate lower mean squared error. The bars are pointwise paired 95% time-block intervals. The experiment measures information available at the collector.*
 
-At each one-second decision time, I used the latest eligible quotes and the previous five seconds of trades. [features.py](features.py) shows how I built the six inputs, resolved simultaneous updates and excluded labels that crossed connection gaps. The target was the forward spot midpoint log return in basis points, `10,000 × log(mid[t+h] / mid[t])`.
+[Conditional estimates](results/cross_exchange/families.csv) · [Ticker forecasts](results/forecasting/pooled_scores.csv) · [Execution comparisons](results/execution/saving.csv) · [Directional simulations](results/execution/directional.csv)
 
-## Quote freshness experiment
+## Data and infrastructure
 
-During development, I compared two forecasts at matched decision times. One used fresh spot quotes and delayed perpetual quotes. The other reversed the delay. Positive differences in R² favor refreshing spot.
+| Panel and recording dates in UTC | Coverage | Market records | Eligible use |
+|---|---|---|---|
+| A · 4–7 December 2026 | 74 h of Kraken BTC/USD and PF_XBTUSD best quotes and trades | 14,955,662 messages in 53,328 files | 57.60 h development, 11.63 h A1 evaluation, 4.77 h A2 evaluation |
+| B · 19–20 December 2026 | 10 h of Kraken spot, the same perpetual and Coinbase BTC-USD, with 25 book levels per side | 36,991,809 market rows plus 11,395 system records in 4,529 files | Frozen transfer, depth, cross-market forecasting, delivery controls and execution |
 
-| Five-second forecasts | ΔR² | Paired 95% interval |
-| --- | ---: | ---: |
-| Observed update frequencies | +0.00390 | [+0.00189, +0.00647] |
-| Balanced one-sided updates | +0.00221 | [+0.00045, +0.00442] |
-| Both markets updated | +0.00228 | [−0.00125, +0.00647] |
+A message, a reconstructed book state and a forecast origin are different units. The panels are discontinuous. Coinbase and full depth are available only in B. The two perpetual interfaces represent one contract. All 54,384 prints match by price, quantity, side and exchange millisecond. I use the unified feed for estimation and substitute legacy data as a sensitivity check.
 
-There were 29,485 spot-only updates and 9,882 perpetual-only updates. A feed that updates three times as often has more opportunities to improve a forecast. This exploratory analysis used development data only. At 30 seconds the comparison was inconclusive.
+![Workflow from receipt and validation through session-aware replay, model comparison and execution simulation](figures/10_architecture.png)
 
-![Five-second advantage of refreshing spot across model specifications and update conditions](figures/control_intervals.png)
+All 15,070,905 available Kraken book checksums matched. Three Coinbase reconnects and one in-session reseed split its book history. The replay removes duplicate trades and checks receipt order, crossing, freshness, scheduler stalls and complete target windows. Local receipt order determines predictive availability. B uses monotonic nanoseconds. Exchange timestamps are diagnostics.
 
-The [feature decomposition](figures/return_alignment.png) separates the first second of the return from the remaining four seconds.
+[Data quality and attrition](docs/Data_Quality.md) · [Feed definitions](collector/DATA.md) · [Recorder instructions](collector/README.md)
 
-## Kraken holdout results
+## Short-horizon forecasting
 
-I used three expanding-window validation folds over 57.6 hours. Each training label had to mature before the next validation window. I froze the models before scoring the independent holdout.
+I use queue imbalance, spreads, relative prices and signed trade flow in the six-input transfer model. The three-market panel adds multi-level order-flow imbalance, liquidity concentration, replenishment, trade intensity, volatility, quote activity and staleness across 105 features. Depth reduces five-second spot loss by 6.51% [5.02%, 8.24%] with spot alone. That contribution falls to 0.20% [−1.01%, 1.14%] given all three markets on the same 6,186 test decisions.
 
-| Holdout | Model | Observations | R² vs zero | Pearson IC | RMSE (bp) |
-| --- | --- | ---: | ---: | ---: | ---: |
-| 5 s | Ridge | 41,845 | 2.157% | 0.1583 | 3.5738 |
-| 5 s | **Boosted trees** | 41,845 | **2.685%** | **0.1741** | **3.5641** |
-| 30 s | **Ridge** | 41,745 | **0.304%** | **0.0740** | **8.9328** |
-| 30 s | Boosted trees | 41,745 | −0.635% | 0.0460 | 8.9747 |
+![Five- and thirty-second ticker results across the three evaluation windows and pooled observations](figures/11_transfer.png)
 
-The model ranking changed with the horizon. Paired 15-minute block bootstrap intervals for tree R² minus ridge R² were [+0.00134, +0.00975] at five seconds and [−0.01578, −0.00440] at 30 seconds. Ridge beat trees at 30 seconds, but its own interval against a zero-return forecast included zero.
+The frozen estimates use the same six features and a spot ticker target. I combine completed pairs and recompute the metrics. Separately, OLS, Ridge and gradient boosting use expanding validation and a purged chronological 60/20/20 design on B. Across ten horizons from 100 ms to 60 s, results vary by venue and horizon. At five seconds the spot tree reaches 21.19% R² in the two-hour panel test. Its loss reduction relative to Ridge has a 95% interval of −2.59% to 4.99%. At 30 seconds every fitted model has negative R² on the perpetual and Coinbase.
 
-![Validation and holdout performance by horizon and model](figures/validation_vs_holdout.png)
+[Feature dictionary](docs/Data_Dictionary.md) · [Model specifications](docs/Methodology.md) · [Full scores](results/forecasting/scores.csv) · [Ablations](results/forecasting/ablation_adjusted.csv)
 
-See [performance by two-hour segment](figures/holdout_stability.png) and [hourly message rates](figures/feed_quality.png) for variation within the recording.
+## Cross-exchange price discovery and latency
 
-## Execution timing and adverse selection
+The Kraken perpetual ticker publishes about 0.97 frames per second. The book produces 17.23 best-quote changes per second. The spot advantage in a 250 ms quote-refresh experiment falls from 0.01345 to 0.00534 in ΔR² when substituting book-derived quotes on 34,678 matched B decisions. The book interval includes zero.
 
-When the aggressive trader followed the five-second forecast, the passive counterparty fared worse relative to the subsequent midpoint. At a simulated 100 ms delay, that gap averaged **1.07 bp** in the original evaluation and **1.43 bp** in the later window. It persisted when I compared buys and sells within the same forecast second. Public trades cannot establish which orders a particular market maker would have filled.
+![Conditional Coinbase gains under delayed inputs, matched observations, strict freshness and fixed parameters](figures/05_delay.png)
 
-| Part of the same recording | Hours | Use |
-| --- | ---: | --- |
-| Development | 57.60 | Fit and validate the forecasting model |
-| Original evaluation | 11.63 | Score the frozen model using the first holdout export |
-| Later window | 4.77 | Apply the same model to the rest of the completed recording |
+Adding 131 ms to Coinbase reduces the five-second spot gain to 0.49% [−1.10%, 1.71%]. Adding 193 ms leaves 0.98% [0.53%, 1.57%] for the perpetual. At 500 ms both point estimates are negative. Different batching and clock conventions and high NTP round-trip times prevent these scenarios from identifying one-way transit time or economic price leadership.
 
-The original export ended at 07:25 UTC on December 7. I kept that cutoff so the original results remain comparable. The final recording continued until 12:11 UTC. The full connection log revealed five returns that crossed reconnects. The execution study reproduced all 41,845 original five-second forecasts and excluded those five returns from its revised scoring.
+[Delivery experiment](notebooks/04_Cross_Exchange_Price_Discovery.ipynb) · [Matched delay estimates](results/cross_exchange/conditional_delay.csv) · [Quote refresh](results/cross_exchange/refresh.csv)
 
-For orders that had to finish within five seconds, five equal slices cost slightly less on average than timing the order with the forecast. A separate simulation that crossed the spread to trade every eligible signal lost money in both periods before fees.
+## Predictive-signal decay
 
-[Read the research note](execution_research/BTC_Execution_Research.pdf) · [Execution notebook](execution_research/execution_optimization.ipynb) · [Adverse selection notebook](execution_research/adverse_selection.ipynb) · [Replay methods](execution_research/METHODS.md)
+Hold the forecast fixed and delay both endpoints of its five-second return. For strong frozen signals the mean signed move reaches half its initial value after 530 ms in A1 and 974 ms in A2. In B the two-second grid does not resolve the crossing. Requiring a longer common path gives 2.06 s [1.33, 3.57] on 1,151 signals. A single execution deadline would hide variation across activity and liquidity conditions.
 
-## Conclusions
+[Decay notebook](notebooks/05_Predictive_Signal_Decay.ipynb) · [Fitted and empirical half-lives](results/signal_decay/half_life.csv) · [Regime estimates](results/signal_decay/regime_decay.csv)
 
-**Model choice depends on the forecast horizon.** Boosted trees reduced five-second RMSE from 3.5738 to 3.5641 bp. At 30 seconds, ridge had the smaller error, though its advantage over predicting zero remained uncertain.
+## Execution optimization and adverse selection
 
-**Update frequency matters when comparing feeds.** Refreshing spot quotes helped most under the observed arrival pattern. Balancing update opportunities reduced the estimated gain by 43%, so the result alone cannot establish that spot leads perpetual prices.
+Compare immediate, seeded random, TWAP, signal-based and depth-aware release policies on matched orders. Walk displayed ladders, cap available size and record unpriceable orders. At 5 BTC, 100 ms and 5 bp per side, only 2,645 of 6,980 attempts can be priced across all five rules. A residual-cost sensitivity at 0.001 BTC removes the estimated TWAP advantage of model timing.
 
-## Reproduce the research figures
+![Directional net returns against a grid of release delays and per-side transaction fees](figures/07_costs.png)
 
-The two forecasting notebooks include saved outputs for viewing on GitHub. To regenerate their figures, use Python 3.12 in a virtual environment and run these commands from the Bitcoin-Market-Microstructure folder. The [execution study](execution_research/#reproduce) includes separate instructions for its notebooks and replay.
+For 119 strong 0.001 BTC directional round trips in B at 100 ms, gross P&L is $0.32 and net P&L is −$5.22 at 5 bp per side. Fees are scenarios. Estimated timing savings from adding Coinbase are 0.011 bp [−0.017, 0.039] on 1,236 test orders.
 
-```bash
-python -m pip install -r research/requirements.txt
-python -m jupyterlab research
-```
+On 38,971 B prints, passive markouts after aligned aggressors are 0.952 bp worse at five seconds [gap −1.463, −0.476]. The same sign appears in both Kraken ticker windows. Pre-print risk ranking improves descriptively with Coinbase, but the loss interval crosses zero. These are observed trades. The replay cannot establish hypothetical queue positions, fills, rebates or actual market impact.
 
-Open [quote_refresh.ipynb](research/quote_refresh.ipynb) or [holdout.ipynb](research/holdout.ipynb) and run all cells. Each notebook reads [aggregate CSV tables](research/tables/) and regenerates three figures. The tables include estimates and confidence intervals from the original study. Refitting the original models or recomputing the bootstrap intervals requires the private event data and forecast records.
+[Execution notebook](notebooks/06_Execution_Optimization.ipynb) · [Adverse selection](notebooks/07_Adverse_Selection.ipynb) · [Priceable orders](results/execution/timing.csv)
 
-## Record live Kraken data
+## Statistical robustness and limitations
 
-The [collector](collector/) connects to public WebSocket feeds without API keys. The following example checks all four feeds, records for three minutes and reports coverage and gaps.
+Training labels mature strictly before the next split. Each comparison fixes eligible observations and uses paired time blocks to preserve local dependence. The release includes calibration, non-overlapping phases, rolling results, feature importance, refitted ablations and multiplicity checks. Relative MSE reductions differ from percentage-point changes in R².
 
-```bash
-python -m pip install -r collector/requirements.txt
-python -m collector check --venue kraken
-python -m collector record --venue kraken --out data --hours 0.05 --flush-seconds 20
-python -m collector report --out data
-```
+The final B test contains just eight 15-minute blocks. Even unanimous block signs yield a minimum two-sided p of 0.0078125, above the first Holm threshold of 0.05/12. Prior examination makes these results exploratory. The source recorder manifests and full wire stream are unavailable for B, limiting independent provenance checks. Public notebooks reproduce aggregate analysis. Event replay and model estimation require private inputs.
 
-Use a fresh output directory for each independent recording. The collector stores timestamps in microseconds and writes compressed Parquet files by stream, venue, symbol and UTC hour. The [offline tests](test_collector.py) exercise decoding, reconnects and file integrity with simulated messages. New recordings remain separate from the historical reports and synthetic example.
+## Future research
 
-## Run the 72-hour synthetic example
+I plan to collect **more than one additional week** of continuous multi-exchange data to test whether Coinbase adds unique predictive information beyond Kraken spot and perpetual futures across independent trading days. I will lock features, hypotheses and evaluation rules before reviewing outcomes. Matched delivery and publication frequency, liquidity, depth, volatility, trading intensity, time of day, model sensitivity and economic significance are central to that test.
 
-Use Python 3.12 in a virtual environment. No API keys or downloads of market data are required.
+[Confirmatory protocol and research priorities](docs/Future_Research.md)
 
-```bash
-python -m pip install -r requirements.txt
-python -m unittest -v test_features
-python demo.py
-```
+## Repository guide and reproduction
 
-The demo generates a seeded random walk over 259,200 one-second decisions. It uses a chronological **60% / 20% / 20%** split.
+| Location | Contents |
+|---|---|
+| [collector](collector/) | Public-feed adapters, order books, clock checks, Parquet writer and offline tests |
+| [src](src/) | Ingestion, features, model evaluation, inference, replay and publication code |
+| [notebooks](notebooks/) | Seven executed analyses with figures embedded |
+| [results](results/) and [figures](figures/) | Aggregate evidence and charts |
+| [reports](reports/) and [docs](docs/) | Research paper, methodology and data interfaces |
+| [tests](tests/) | Synthetic mechanics, statistical reconciliation and notebook checks |
 
-| Period | Duration | Purpose |
-| --- | ---: | --- |
-| Training | 43 h 12 min | Fit both models |
-| Validation | 14 h 24 min | Select the lower-RMSE model for each horizon |
-| Test | 14 h 24 min | Score the selected model after refitting on the first 80% |
+Run from this directory with Python 3.12. The following commands use no live market connections.
 
-Training and validation exclude labels that reach the next period. The demo illustrates the workflow. The Kraken results above come from the original study, which used separate recorded data and a different validation schedule.
+~~~powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe src\demo.py
+.\.venv\Scripts\python.exe src\notebooks.py
+.\.venv\Scripts\python.exe src\report.py
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+~~~
 
-- [features.py](features.py) adapts the original feature and label code to in-memory batches. It uses local timestamps and sequence numbers to resolve ties, rejects stale quotes, deduplicates trades and excludes returns crossing connection gaps.
-- [demo.py](demo.py) generates four streams, constructs six features and fits standardized ridge and histogram gradient boosting. The inputs are spot and perpetual queue imbalance, spot spread, log midpoint basis and two five-second signed volume imbalances.
-- [test_features.py](test_features.py) checks receipt boundaries, duplicate trades, quote staleness, reconnections and label maturity.
+[Complete offline instructions and private replay interface](docs/Reproduction.md)
 
+## Research archive and version history
+
+**v2.0** is the integrated study. The [completed v1.0 Kraken research](archive/Kraken_74h/) remains available at its [preserved commit](https://github.com/5tevenZhang/Quantitative-Research-Projects/tree/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/). See the [archive](archive/) for the historical material and repository history.

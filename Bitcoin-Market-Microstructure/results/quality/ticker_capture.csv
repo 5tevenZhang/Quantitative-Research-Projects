@@ -1,0 +1,5 @@
+feed,rows,parts,unique_sessions,ahead,reversals,gap_limit_s,gaps
+spot_book,11661541,13338,9,9995143,0,5,6
+perp_book,1055444,13336,9,911957,0,5,6
+spot_trades,963617,13333,8,812417,0,30,2
+perp_trades,1275060,13321,9,1067071,0,30,3

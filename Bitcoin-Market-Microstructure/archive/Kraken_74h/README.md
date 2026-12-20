@@ -1,0 +1,16 @@
+# Original Kraken Research · v1.0
+
+**Steven Zhang · Completed and archived**
+
+The 74-hour study contains 14,955,662 local messages from Kraken BTC/USD spot and PF_XBTUSD perpetual futures. Four ticker and trade streams supported six receipt-time features, expanding-window development and a frozen evaluation. The five-second boosted model achieved a Pearson IC of 0.1741 and R² of 2.69% on the 41,845-decision holdout. The 30-second result favored Ridge. Apparent spot freshness depended in part on publication frequency. Execution simulations and passive markouts tested whether forecasts could inform trading decisions.
+
+## Preserved material
+
+The [permanent source tree](https://github.com/5tevenZhang/Quantitative-Research-Projects/tree/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/) contains the 77 files publicly available in the Bitcoin directory at [commit 78cffe66657d304447f43a9f9b1b638af2812690](https://github.com/5tevenZhang/Quantitative-Research-Projects/commit/78cffe66657d304447f43a9f9b1b638af2812690). The [archival branch](https://github.com/5tevenZhang/Quantitative-Research-Projects/tree/archive/btc-v1.0-kraken-74h/Bitcoin-Market-Microstructure/) points to that commit. The commit is the immutable citation for this milestone. The archive covers the public research materials as published. Private recordings, prediction records and offline working papers are excluded.
+
+- [Research overview](https://github.com/5tevenZhang/Quantitative-Research-Projects/blob/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/README.md) and [execution report](https://github.com/5tevenZhang/Quantitative-Research-Projects/blob/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/execution_research/BTC_Execution_Research.pdf)
+- [Holdout notebook](https://github.com/5tevenZhang/Quantitative-Research-Projects/blob/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/research/holdout.ipynb) and [quote freshness notebook](https://github.com/5tevenZhang/Quantitative-Research-Projects/blob/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/research/quote_refresh.ipynb)
+- [Order timing](https://github.com/5tevenZhang/Quantitative-Research-Projects/blob/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/execution_research/execution_optimization.ipynb) and [adverse selection](https://github.com/5tevenZhang/Quantitative-Research-Projects/blob/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/execution_research/adverse_selection.ipynb)
+- [Feature implementation](https://github.com/5tevenZhang/Quantitative-Research-Projects/blob/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/features.py), [collector](https://github.com/5tevenZhang/Quantitative-Research-Projects/tree/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/collector/), [research tables](https://github.com/5tevenZhang/Quantitative-Research-Projects/tree/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/research/tables/) and [requirements](https://github.com/5tevenZhang/Quantitative-Research-Projects/blob/78cffe66657d304447f43a9f9b1b638af2812690/Bitcoin-Market-Microstructure/requirements.txt)
+
+[Return to the integrated project](../../)

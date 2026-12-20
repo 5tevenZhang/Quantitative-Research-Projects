@@ -1,0 +1,5 @@
+source,n,median_rtt_ms,p95_rtt_ms,median_offset_ms,p05_offset_ms,p95_offset_ms
+kraken_perp,1388,303.617,484.9519,-8.9085,-98.86265,-1.81625
+kraken_spot,1362,322.612,479.75445,8.654,-68.05125,15.1558
+ntp:time.cloudflare.com,285,151.368,178.3038,0.088,-7.4452,10.338
+ntp:time.google.com,96,158.8355,198.406,2.12,-15.9015,11.307

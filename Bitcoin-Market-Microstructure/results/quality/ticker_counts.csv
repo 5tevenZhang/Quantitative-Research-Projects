@@ -1,0 +1,19 @@
+experiment,step,before,removed,remaining
+A1_5,eligible grid,41882,0,41882
+A1_5,target matures before boundary,41882,5,41877
+A1_5,live midpoint path,41877,22,41855
+A1_5,complete six features,41855,15,41840
+A2_5,eligible grid,17165,0,17165
+A2_5,target matures before boundary,17165,5,17160
+A2_5,live midpoint path,17160,7,17153
+A2_5,complete six features,17153,60,17093
+A_train_5,mature live labels and finite inputs,207360,550,206810
+A1_30,eligible grid,41882,0,41882
+A1_30,target matures before boundary,41882,30,41852
+A1_30,live midpoint path,41852,97,41755
+A1_30,complete six features,41755,15,41740
+A2_30,eligible grid,17165,0,17165
+A2_30,target matures before boundary,17165,30,17135
+A2_30,live midpoint path,17135,32,17103
+A2_30,complete six features,17103,60,17043
+A_train_30,mature live labels and finite inputs,207360,729,206631

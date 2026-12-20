@@ -1,0 +1,9 @@
+experiment,step,before,removed,remaining
+selection_whole,eligible grid,40309,0,40309
+selection_whole,earlier decision in period,40309,0,40309
+selection_whole,valid path through 5s,40309,585,39724
+selection_whole,eligible pre-print signal,39724,753,38971
+selection_test,eligible grid,40309,0,40309
+selection_test,earlier decision in period,40309,33862,6447
+selection_test,valid path through 5s,6447,111,6336
+selection_test,eligible pre-print signal,6336,640,5696
